@@ -328,9 +328,6 @@
     <loc>https://lecouloirdusavoir.com/article-decentralisation-deconcentration.html</loc>
   </url>
   <url>
-    <loc>https://lecouloirdusavoir.com/article-didactique-disciplines-2.html</loc>
-  </url>
-  <url>
     <loc>https://lecouloirdusavoir.com/article-didactique-disciplines.html</loc>
   </url>
   <url>
@@ -397,9 +394,6 @@
     <loc>https://lecouloirdusavoir.com/article-transfert-mohebs-beye.html</loc>
   </url>
   <url>
-    <loc>https://lecouloirdusavoir.com/article1_stivation.html</loc>
-  </url>
-  <url>
     <loc>https://lecouloirdusavoir.com/articles.html</loc>
     <lastmod>2026-10-18</lastmod>
   </url>
@@ -413,13 +407,7 @@
     <loc>https://lecouloirdusavoir.com/bilinguisme-scolaire-afrique.html</loc>
   </url>
   <url>
-    <loc>https://lecouloirdusavoir.com/briseurs-chaines.html</loc>
-  </url>
-  <url>
     <loc>https://lecouloirdusavoir.com/caroline-goldman-limites-time-out.html</loc>
-  </url>
-  <url>
-    <loc>https://lecouloirdusavoir.com/carte-espace-rh-management-courage.html</loc>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/cfee-2026-analyse-critiques-cosydep.html</loc>
@@ -489,9 +477,6 @@
     <loc>https://lecouloirdusavoir.com/crem-2026-reforme-confirme-proposition.html</loc>
   </url>
   <url>
-    <loc>https://lecouloirdusavoir.com/decentralisation-deconcentration.html</loc>
-  </url>
-  <url>
     <loc>https://lecouloirdusavoir.com/decloisonnement-elementaire-college-mathematiques.html</loc>
   </url>
   <url>
@@ -547,9 +532,6 @@
     <loc>https://lecouloirdusavoir.com/interactions-enseignants.html</loc>
   </url>
   <url>
-    <loc>https://lecouloirdusavoir.com/interactions-langue-seconde.html</loc>
-  </url>
-  <url>
     <loc>https://lecouloirdusavoir.com/jexiis-stivation-wolof.html</loc>
   </url>
   <url>
@@ -582,9 +564,6 @@
     <loc>https://lecouloirdusavoir.com/management-didactique.html</loc>
   </url>
   <url>
-    <loc>https://lecouloirdusavoir.com/management-principal-CEM-senegal-v5.html</loc>
-  </url>
-  <url>
     <loc>https://lecouloirdusavoir.com/management-principal-CEM-senegal.html</loc>
   </url>
   <url>
@@ -596,9 +575,6 @@
   <url>
     <loc>https://lecouloirdusavoir.com/mentions-legales.html</loc>
     <lastmod>2026-10-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lecouloirdusavoir.com/modele-allosterique.html</loc>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/modele-stivation.html</loc>
@@ -635,9 +611,6 @@
     <lastmod>2026-10-18</lastmod>
   </url>
   <url>
-    <loc>https://lecouloirdusavoir.com/qr-code-couloir.html</loc>
-  </url>
-  <url>
     <loc>https://lecouloirdusavoir.com/rasef-creaq-inspecteur-formation-pairs.html</loc>
   </url>
   <url>
@@ -655,9 +628,6 @@
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/statut-enseignant-conges-absences-discipline.html</loc>
-  </url>
-  <url>
-    <loc>https://lecouloirdusavoir.com/stivation-allosterique.html</loc>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/stivation-apprentissage-organisationnel-ali-ba.html</loc>
@@ -680,21 +650,21 @@
     <loc>https://lecouloirdusavoir.com/stivation.html</loc>
   </url>
   <url>
-    <loc>https://lecouloirdusavoir.com/styles-apprentissage.html</loc>
-  </url>
-  <url>
     <loc>https://lecouloirdusavoir.com/temps-enseignement-effectif.html</loc>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/transfert-plurilingue-mohebs.html</loc>
   </url>
   <url>
-    <loc>https://lecouloirdusavoir.com/t%C3%A9moignages.html</loc>
-  </url>
-  <url>
     <loc>https://lecouloirdusavoir.com/sanctions-disciplinaires-demandes-explication-abusives-ali-ba.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lecouloirdusavoir.com/temoignages.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
