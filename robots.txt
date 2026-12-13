@@ -1,4 +1,12 @@
 User-agent: *
 Allow: /
+Disallow: /archive/
+Disallow: /test.html
+Disallow: /build_hero.py
+Disallow: /patch_liens_internes.py
+Disallow: /correctif-seo-cfee-blanc.txt
+Disallow: /LISEZ-MOI.txt
+Disallow: /wrangler.toml
+Disallow: /*.zip$
 
 Sitemap: https://lecouloirdusavoir.com/sitemap.xml
