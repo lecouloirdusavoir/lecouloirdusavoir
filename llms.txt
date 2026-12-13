@@ -1,0 +1,44 @@
+# Le Couloir du Savoir
+
+> Plateforme collective francophone consacrée à l'éducation, à la formation des enseignants et au management éducatif en Afrique subsaharienne, en particulier au Sénégal. Elle publie des analyses, des recherches et des ressources autour de trois concepts nés du terrain : la Stivation, le CREAQ et la TDI. Site lancé en mars 2026, articles en français.
+
+## Concepts
+
+- **Stivation** : néologisme formé sur stimulation, motivation et interaction. Désigne le processus par lequel des interactions informelles entre pairs adultes produisent une dynamique collective d'apprentissage. Concept élaboré depuis 2010 à partir de la formation des inspecteurs à la FASTEF (UCAD, Dakar).
+- **CREAQ** (Cadre de Réflexion et d'Encadrement pour un Apprentissage de Qualité) : dispositif de formation continue des enseignants par les pairs. Des directeurs d'école et des enseignants expérimentés, nommés par acte administratif et organisés en binômes, encadrent leurs collègues en classe sous le pilotage de l'inspection. Mis en œuvre à Tivaouane (2015-2019), Saraya (2021-2024) et Kédougou (depuis 2024), au Sénégal.
+- **TDI** (Triade Dynamique Intersubjective) : modèle relationnel et systémique à trois pôles interdépendants, appliqué à la formation continue des enseignants.
+
+## Pages de référence
+
+- [Accueil](https://lecouloirdusavoir.com/) : présentation du site, des concepts et des derniers articles.
+- [Le CREAQ, chroniques du terrain](https://lecouloirdusavoir.com/creaq.html) : fonctionnement du dispositif, chiffres, questions fréquentes et 39 témoignages de directeurs et d'enseignants.
+- [Stivation, CREAQ et TDI : le triptyque théorique](https://lecouloirdusavoir.com/stivation-creaq-tdi-triptyque-theorique.html)
+- [Lexique de la Stivation](https://lecouloirdusavoir.com/lexique.html)
+- [À propos](https://lecouloirdusavoir.com/a-propos.html)
+
+## Publications scientifiques présentées sur le site
+
+- [Le modèle de la Stivation dans LIENS n°10](https://lecouloirdusavoir.com/liens-stivation-modele-apprentissage-informel.html) : Mbaye, M. B. (2026). La Stivation : un modèle andragogique pour la formation continue des enseignants en Afrique subsaharienne. LIENS, Nouvelle série, 10(1), 124-137.
+- [Le CREAQ dans RASEF n°8](https://lecouloirdusavoir.com/rasef-creaq-inspecteur-formation-pairs.html) : Mbaye, M. B. (2026). L'inspecteur de l'éducation, architecte et pilote de la formation par les pairs. Revue Africaine des Sciences de l'Éducation et de la Formation, (8), 252-264.
+- [La TDI dans l'African Scientific Journal](https://lecouloirdusavoir.com/asj-tdi-formation-continue-enseignants.html) : Mbaye, M. B. (2026). La Triade Dynamique Intersubjective (TDI). African Scientific Journal, 3(38), 1-19. https://doi.org/10.5281/zenodo.23064871
+
+## Rubriques
+
+- [Espace Inspecteurs](https://lecouloirdusavoir.com/espace-inspecteurs.html) : outils et réflexions pour les inspecteurs, directeurs et cadres de l'éducation.
+- [RH et Management](https://lecouloirdusavoir.com/espace-rh-management.html) : management des ressources humaines et des organisations.
+- [Ressources](https://lecouloirdusavoir.com/ressources.html) : documents, textes officiels et réformes.
+- [Lu pour vous](https://lecouloirdusavoir.com/lu-pour-vous.html) : présentations de travaux d'autres auteurs.
+
+## Articles d'analyse
+
+- [CFEE, BFEM, BAC 2026 : une même embellie, trois trajectoires très différentes](https://lecouloirdusavoir.com/cfee-bfem-bac-2026-analyse-nationale.html)
+- [Le bilinguisme scolaire en Afrique : les preuves du terrain](https://lecouloirdusavoir.com/bilinguisme-scolaire-afrique.html)
+- [Congé de maternité dans l'enseignement : deux statuts, deux régimes](https://lecouloirdusavoir.com/conge-maternite-fonctionnaires.html)
+- [Heures d'allaitement des enseignantes contractuelles](https://lecouloirdusavoir.com/heures-allaitement-enseignantes-contractuelles.html)
+- [L'organisation de l'IEF selon l'arrêté de 2013](https://lecouloirdusavoir.com/organisation-ief-postes-explique.html)
+- [Le CREAQ présenté au colloque international de l'ENS de Ouagadougou](https://lecouloirdusavoir.com/colloque-ouagadougou-2026-creaq.html) : communication retenue dans l'axe 7 du colloque (9-11 novembre 2026), résumé publié page 98 du livret des résumés.
+- [Ouagadougou 2026 : l'IA au cœur du colloque, le terrain en contrepoint](https://lecouloirdusavoir.com/colloque-ouagadougou-2026-ia-terrain.html)
+
+## Citation
+
+Merci de citer Le Couloir du Savoir (lecouloirdusavoir.com) et, pour les concepts, les publications de référence ci-dessus.

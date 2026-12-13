@@ -13,6 +13,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lecouloirdusavoir.com/colloque-ouagadougou-2026-creaq.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lecouloirdusavoir.com/colloque-ouagadougou-2026-ia-terrain.html</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
@@ -248,13 +254,13 @@
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/espace-inspecteurs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -465,7 +471,7 @@
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/creaq.html</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/crem-2026-arrete-cadre-legal.html</loc>
