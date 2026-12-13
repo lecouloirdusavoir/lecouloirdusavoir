@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Page introuvable | Le Couloir du Savoir</title>
+<meta content="Cette page n'existe pas ou a changé d'adresse. Retrouvez les articles, les ressources et les concepts du Couloir du Savoir." name="description"/>
+<meta content="noindex, follow" name="robots"/>
+<link rel="icon" href="/favicon.ico">
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-9SDJVY86L2"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-9SDJVY86L2');
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Literata:ital,opsz,wght@0,18..144,400;0,18..144,500;0,18..144,600;1,18..144,400&amp;family=DM+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#0F4C3A;--emerald:#0F4C3A;--teal:#0E6B7C;--gold:#E0996B;--laterite:#A8461D;--sand:#F5EED8;--cream:#FDFAF3;--rust:#B85533;--sage:#4A7C6F;--plum:#6B3F6E;--text:#2A2A2A;--muted:#6B7280;--white:#FFFFFF;--violet:#534AB7;--gold-dark:#7A5910;--emerald-light:#52b788;--forest:#2d6a4f;--emerald-dark:#37493F;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Literata',Georgia,serif;background:var(--cream);color:var(--text);line-height:1.85}
+.masthead{background:rgba(15,76,58,1);padding:0.7rem 40px 0}
+.masthead-row1{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace,'DM Sans',sans-serif;font-size:0.66rem;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.55);padding-bottom:0.6rem;border-bottom:1px solid rgba(224,153,107,0.2)}
+.masthead-row2{display:flex;align-items:baseline;justify-content:space-between;padding:0.85rem 0 0.8rem;flex-wrap:wrap;gap:0.6rem}
+.nav-brand{font-family:'Zilla Slab',serif;font-size:1.05rem;font-weight:700;color:var(--gold);text-decoration:none}
+.nav-brand span{color:#fff;font-weight:400;font-style:italic}
+.nav-links{display:flex;align-items:center;gap:17px;list-style:none;flex-wrap:wrap}
+.nav-links a{font-family:'DM Sans',sans-serif;font-size:0.67rem;font-weight:500;color:rgba(255,255,255,0.72);text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;transition:color 0.2s;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.nav-toggle span{width:22px;height:2px;background:var(--gold);border-radius:2px}
+.mobile-nav{display:none;background:rgba(15,76,58,0.98);padding:24px 24px 32px;flex-direction:column;gap:4px;border-bottom:1px solid rgba(224,153,107,0.2)}
+.mobile-nav.open{display:flex}
+.mobile-nav a{font-family:'DM Sans',sans-serif;font-size:0.9rem;color:rgba(255,255,255,0.75);text-decoration:none;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.04em}
+.mobile-nav a:hover{color:var(--gold)}
+.container{max-width:1100px;margin:0 auto;padding:0 40px}
+
+/* Hero */
+.hero{background:var(--emerald);padding:64px 0 60px;border-bottom:2px solid rgba(224,153,107,0.3);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:400px;height:400px;background:radial-gradient(circle,rgba(224,153,107,0.12) 0%,transparent 70%);pointer-events:none}
+.hero h1{font-family:'Zilla Slab',serif;font-size:2.4rem;font-weight:900;color:#fff;margin-bottom:16px;line-height:1.2;position:relative;z-index:2}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{font-size:1rem;color:rgba(255,255,255,0.68);max-width:620px;margin-bottom:28px;position:relative;z-index:2}
+.hero-stats{display:flex;gap:40px;position:relative;z-index:2}
+.hero-stat strong{font-family:'Zilla Slab',serif;font-size:1.8rem;color:var(--gold);display:block}
+.hero-stat span{font-family:'DM Sans',sans-serif;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.4)}
+.eyebrow{font-family:'DM Sans',sans-serif;font-size:0.7rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;position:relative;z-index:2}
+
+/* Nav categories */
+.cat-nav{background:#fff;border-bottom:1px solid rgba(15,76,58,0.1);padding:0;position:sticky;top:0;z-index:50;overflow-x:auto}
+.cat-nav-inner{display:flex;white-space:nowrap}
+.cat-btn{font-family:'DM Sans',sans-serif;font-size:0.72rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);padding:16px 20px;border:none;background:none;cursor:pointer;border-bottom:2px solid transparent;text-decoration:none;display:inline-block}
+.cat-btn:hover{color:var(--emerald);border-bottom-color:var(--gold)}
+
+/* Sections */
+.res-section{padding:60px 0;border-bottom:1px solid rgba(15,76,58,0.08)}
+.sec-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.sec-title{font-family:'Zilla Slab',serif;font-size:1.6rem;font-weight:700;color:var(--navy);margin-bottom:8px}
+.sec-desc{font-size:0.92rem;color:var(--muted);max-width:640px;margin-bottom:32px}
+
+/* Document cards */
+.doc-list{display:flex;flex-direction:column;gap:10px}
+.doc-grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.doc-card{background:#fff;border:1px solid rgba(15,76,58,0.1);border-top:3px solid transparent;border-radius:6px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;transition:border-color 0.2s,transform 0.2s}.doc-actions{display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex-shrink:0}
+.doc-card:hover{border-color:rgba(224,153,107,0.4);border-top-color:var(--laterite);transform:translateY(-2px)}
+.doc-info{flex:1;min-width:200px}
+.doc-tag{font-family:'DM Sans',sans-serif;font-size:0.6rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(224,153,107,0.9);margin-bottom:6px}
+.doc-title{font-size:0.92rem;font-weight:600;color:var(--navy);margin-bottom:4px;line-height:1.4}
+.doc-sub{font-family:'DM Sans',sans-serif;font-size:0.75rem;color:var(--muted)}
+.doc-btn{font-family:'DM Sans',sans-serif;font-size:0.75rem;font-weight:600;background:var(--navy);color:#fff;padding:10px 18px;border-radius:4px;text-decoration:none;white-space:nowrap;flex-shrink:0}
+.doc-btn:hover{background:var(--teal)}
+
+/* WhatsApp */
+.wa-block{background:#054a1e;border-radius:8px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:48px}
+.wa-block p{font-size:0.95rem;color:rgba(255,255,255,0.9)}
+.wa-block strong{color:#fff}
+.wa-btn{font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:700;background:#25D366;color:#fff;padding:12px 24px;border-radius:4px;text-decoration:none;white-space:nowrap}
+
+/* Footer */
+footer{background:var(--emerald);padding:56px 0 28px}
+.footer-inner{max-width:1180px;margin:0 auto;padding:0 40px;display:grid;gap:60px;margin-bottom:40px}
+.fbrand{font-family:'Zilla Slab',serif;font-size:1.1rem;font-weight:700;color:var(--gold);margin-bottom:12px}
+.flinks{list-style:none}
+.flinks li{margin-bottom:8px}
+.flinks a{font-size:0.85rem;color:rgba(255,255,255,0.45);text-decoration:none;transition:color 0.2s}
+.flinks a:hover{color:var(--gold)}
+.footer-bottom{max-width:1180px;margin:0 auto;padding:24px 40px 0;border-top:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-bottom span{font-family:'DM Sans',sans-serif;font-size:0.72rem;color:rgba(255,255,255,0.3)}
+
+@media(max-width:900px){
+  nav{padding:0 20px}
+  .nav-links{display:none}
+  .nav-toggle{display:flex}
+  .container{padding:0 20px}
+  .doc-grid2{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr !important;gap:28px}
+  .hero h1{font-size:1.8rem}
+  .hero-stats{gap:24px}
+}
+@media(max-width:600px){
+  .doc-card{flex-direction:column;align-items:flex-start}
+  .doc-btn{width:100%;text-align:center}
+  .wa-block{flex-direction:column}
+}
+
+/* Texte justifié */
+.hero p,.sec-desc,.doc-sub,.legal p,.legal li,.wa-block p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+footer p{text-align:justify;hyphens:auto}
+</style>
+<link rel="icon" href="/favicon.ico">
+<meta property="og:image" content="https://lecouloirdusavoir.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+.e404{max-width:760px;margin:0 auto;padding:56px 24px 72px;text-align:justify}
+.e404 h2{font-family:'Zilla Slab',serif;color:var(--emerald);font-size:1.5rem;margin:0 0 14px}
+.e404 p{font-family:'Literata',serif;line-height:1.75;color:var(--text);margin:0 0 18px}
+.e404 ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.e404 li a{display:block;padding:12px 16px;border:1px solid rgba(15,76,58,0.2);border-radius:4px;font-family:'DM Sans',sans-serif;font-size:0.92rem;color:var(--emerald);text-decoration:none;text-align:left}
+.e404 li a:hover{border-color:var(--emerald);background:var(--cream)}
+</style>
+</head>
+<body>
+<div class="masthead">
+<div class="masthead-row1">
+<span>Cadre de réflexion &amp; d'encadrement · depuis 2010</span>
+<span>lecouloirdusavoir.com</span>
+</div>
+<div class="masthead-row2">
+<a class="nav-brand" href="/">Le Couloir <span>du Savoir</span></a>
+<ul class="nav-links">
+<li><a href="/#about">Le Site</a></li>
+<li><a href="/#concepts">Concepts</a></li>
+<li><a href="/#publications">Articles &amp; Contributions</a></li>
+<li><a href="/creaq.html">CREAQ</a></li>
+<li><a href="/lu-pour-vous.html">Lu pour Vous</a></li>
+<li><a href="/ressources.html">Ressources</a></li>
+<li><a href="/espace-inspecteurs.html">Inspecteurs</a></li>
+<li><a href="/espace-rh-management.html">RH &amp; Management</a></li>
+<li><a href="/partenariats.html">Partenariats</a></li>
+<li><a href="/#contact">Contact</a></li>
+<li><a href="/a-propos.html">À propos</a></li>
+</ul>
+<div class="nav-toggle" role="button" tabindex="0" aria-label="Ouvrir le menu" onclick="document.getElementById('mn').classList.toggle('open')">
+<span></span><span></span><span></span>
+</div>
+</div>
+</div>
+<div class="mobile-nav" id="mn">
+<a href="/">Accueil</a>
+<a href="/#publications">Articles &amp; Contributions</a>
+<a href="/creaq.html">CREAQ</a>
+<a href="/lu-pour-vous.html">Lu pour Vous</a>
+<a href="/ressources.html">Ressources</a>
+<a href="/espace-inspecteurs.html">Inspecteurs</a>
+<a href="/espace-rh-management.html">RH &amp; Management</a>
+<a href="/partenariats.html">Partenariats</a>
+<a href="/a-propos.html">À propos</a>
+</div>
+<div class="hero">
+<div class="container">
+<p class="eyebrow">Erreur 404</p>
+<h1>Page introuvable</h1>
+<p>L'adresse demandée n'existe pas, ou la page a été déplacée lors d'une réorganisation du site.</p>
+</div>
+</div>
+<main class="e404">
+<h2>Où vouliez-vous aller ?</h2>
+<p>Si vous avez suivi un lien partagé sur WhatsApp ou Facebook, il est possible que l'article ait changé d'adresse. Les rubriques ci-dessous rassemblent l'ensemble des contenus publiés.</p>
+<ul>
+<li><a href="/">Accueil</a></li>
+<li><a href="/articles.html">Tous les articles</a></li>
+<li><a href="/ressources.html">Ressources et textes officiels</a></li>
+<li><a href="/creaq.html">Le CREAQ</a></li>
+<li><a href="/stivation-creaq-tdi-triptyque-theorique.html">Stivation, CREAQ et TDI</a></li>
+<li><a href="/espace-inspecteurs.html">Espace Inspecteurs</a></li>
+<li><a href="/espace-rh-management.html">RH et Management</a></li>
+<li><a href="/lexique.html">Lexique de la Stivation</a></li>
+</ul>
+</main>
+<footer>
+<div class="footer-inner" style="grid-template-columns:2fr 1fr">
+<div>
+<div class="fbrand">Le Couloir du Savoir <span style="color:rgba(255,255,255,0.4);font-style:italic;font-weight:400"></span></div>
+<p style="font-size:0.85rem;color:rgba(255,255,255,0.4);line-height:1.7;margin-bottom:16px">Plateforme collective de réflexion et de ressources sur l'éducation, la formation des enseignants et le management éducatif en Afrique subsaharienne.</p>
+<a href="https://wa.me/221763615562?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20Le%20Couloir%20du%20Savoir." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;font-family:sans-serif;font-size:0.78rem;font-weight:600;padding:10px 18px;border-radius:4px;text-decoration:none">📱 WhatsApp</a>
+</div>
+<div>
+<p style="font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:16px">Navigation</p>
+<ul class="flinks">
+<li><a href="/">Accueil</a></li>
+<li><a href="/#publications">Articles &amp; Contributions</a></li>
+<li><a href="/creaq.html">CREAQ</a></li>
+<li><a href="/lu-pour-vous.html">Lu pour Vous</a></li>
+<li><a href="/espace-inspecteurs.html">Espace Inspecteurs</a></li>
+<li><a href="/espace-rh-management.html">RH &amp; Management</a></li>
+<li><a href="/partenariats.html">Partenariats</a></li>
+<li><a href="/a-propos.html">À propos</a></li>
+<li><a href="/#contact">Contact</a></li>
+<li><a href="/mentions-legales.html">Mentions légales</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 <strong style="color:var(--gold)">Le Couloir du Savoir</strong> · Afrique subsaharienne</span>
+<div style="display:flex;gap:0;height:16px;border-radius:2px;overflow:hidden"><span style="width:16px;height:16px;background:#00853F"></span><span style="width:16px;height:16px;background:#FDEF42"></span><span style="width:16px;height:16px;background:#E31B23"></span></div>
+</div>
+</footer>
+<script>function toggleNav(){document.getElementById('mn').classList.toggle('open')}</script>
+</body>
+</html>
