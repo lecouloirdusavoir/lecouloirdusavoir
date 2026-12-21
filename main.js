@@ -56,7 +56,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // SEO automatique — title et description par page
   const SEO = {
     "index.html":                          { title: "Le Couloir du Savoir | Plateforme pédagogique pour l'éducation en Afrique", desc: "Ressources pédagogiques innovantes pour enseignants et inspecteurs du Sénégal : Stivation, CREAQ, TDI." },
-    "creaq.html":                          { title: "CREAQ | Cadre de Réflexion pour des Enseignements-Apprentissages de Qualité", desc: "Le CREAQ, cadre pédagogique développé au Sénégal depuis 2015 pour améliorer la qualité des apprentissages." },
+    "creaq.html":                          { title: "CREAQ | Cadre de Réflexion et d'Encadrement pour un Apprentissage de Qualité", desc: "Le CREAQ, cadre pédagogique développé au Sénégal depuis 2015 pour améliorer la qualité des apprentissages." },
     "modele-stivation.html":               { title: "Le Modèle Stivation | STImulation + moTIVATION + interACTION", desc: "Le modèle Stivation transforme les apprentissages. Validé sur 874 enseignants au Sénégal." },
     "espace-inspecteurs.html":             { title: "Espace Inspecteurs | Ressources pour l'IEF au Sénégal", desc: "Outils de supervision, modèles pédagogiques et partage d'expériences pour les inspecteurs de l'éducation." },
     "article-motivation-intrinseque.html": { title: "Motivation Intrinsèque à l'École | Stimuler l'Envie d'Apprendre", desc: "Comment développer la motivation intrinsèque en classe ? Analyse pour l'élève africain." },
