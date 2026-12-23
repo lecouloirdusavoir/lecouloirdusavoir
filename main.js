@@ -164,7 +164,7 @@ document.addEventListener('DOMContentLoaded', function () {
     { href: "inspecteur-creaq.html",                  label: "L'inspecteur et le CREAQ" },
     { href: "modele-stivation.html",                  label: "Le modèle Stivation" },
     { href: "creaq.html",                             label: "Le CREAQ en action" },
-    { href: "lu-pour-vous.html",                      label: "Lu pour vous — Synthèses de recherches" }
+    { href: "lu-pour-vous.html",                      label: "Lu pour vous : synthèses de recherches" }
   ];
 
   const EXCLURE = ["index.html", "a-propos.html", "espace-inspecteurs.html", "témoignages.html", "lexique.html", "politique-confidentialite.html", "qr-code-couloir.html"];
