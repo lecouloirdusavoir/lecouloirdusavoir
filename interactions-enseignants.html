@@ -5,285 +5,175 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="keywords" content="interaction professionnelle enseignants, collaboration pédagogique, Stivation, développement professionnel Sénégal"/>
 <title>L'interaction professionnelle entre enseignants</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Literata:ital,opsz,wght@0,18..144,400;0,18..144,500;0,18..144,600;1,18..144,400&amp;family=DM+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
-  :root {
-    --navy:  #0F4C3A;
-    --gold:  #D4A017;
-    --gold-light: #f0d060;
-    --cream: #fdf8ef;
-    --ink:   #1a1a2e;
-    --mid:   #4a4a6a;
-    --rule:  #e2d8c4;
-  }
+:root{--navy:#0F4C3A;--emerald:#0F4C3A;--teal:#0E6B7C;--gold:#E0996B;--laterite:#A8461D;--sand:#F5EED8;--cream:#FDFAF3;--rust:#B85533;--sage:#4A7C6F;--plum:#6B3F6E;--text:#2A2A2A;--muted:#6B7280;--white:#FFFFFF;--violet:#534AB7;--gold-dark:#7A5910;--emerald-light:#52b788;--forest:#2d6a4f;--emerald-dark:#37493F;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Literata',Georgia,serif;background:var(--cream);color:var(--text);line-height:1.85}
+.masthead{background:rgba(15,76,58,1);padding:0.7rem 40px 0}
+.masthead-row1{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace,'DM Sans',sans-serif;font-size:0.66rem;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.55);padding-bottom:0.6rem;border-bottom:1px solid rgba(224,153,107,0.2)}
+.masthead-row2{display:flex;align-items:baseline;justify-content:space-between;padding:0.85rem 0 0.8rem;flex-wrap:wrap;gap:0.6rem}
+.nav-brand{font-family:'Zilla Slab',serif;font-size:1.05rem;font-weight:700;color:var(--gold);text-decoration:none}
+.nav-brand span{color:#fff;font-weight:400;font-style:italic}
+.nav-links{display:flex;align-items:center;gap:17px;list-style:none;flex-wrap:wrap}
+.nav-links a{font-family:'DM Sans',sans-serif;font-size:0.67rem;font-weight:500;color:rgba(255,255,255,0.72);text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;transition:color 0.2s;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.nav-toggle span{width:22px;height:2px;background:var(--gold);border-radius:2px}
+.mobile-nav{display:none;background:rgba(15,76,58,0.98);padding:24px 24px 32px;flex-direction:column;gap:4px;border-bottom:1px solid rgba(224,153,107,0.2)}
+.mobile-nav.open{display:flex}
+.mobile-nav a{font-family:'DM Sans',sans-serif;font-size:0.9rem;color:rgba(255,255,255,0.75);text-decoration:none;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.04em}
+.mobile-nav a:hover{color:var(--gold)}
+.container{max-width:1100px;margin:0 auto;padding:0 40px}
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+.hero{background:var(--emerald);padding:64px 0 60px;border-bottom:2px solid rgba(224,153,107,0.3);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:400px;height:400px;background:radial-gradient(circle,rgba(224,153,107,0.12) 0%,transparent 70%);pointer-events:none}
+.hero-inner{max-width:820px}
+.hero h1{font-family:'Zilla Slab',serif;font-size:2.4rem;font-weight:900;color:#fff;margin-bottom:18px;line-height:1.2;position:relative;z-index:2}
+.hero h1 em{color:var(--gold);font-style:italic}
+.eyebrow{font-family:'DM Sans',sans-serif;font-size:0.7rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;position:relative;z-index:2}
+.eyebrow a{color:var(--gold);text-decoration:none}
+.eyebrow a:hover{text-decoration:underline}
+.art-meta{display:flex;align-items:center;gap:24px;flex-wrap:wrap;position:relative;z-index:2}
+.art-meta-item{font-family:'DM Sans',sans-serif;font-size:0.72rem;color:rgba(255,255,255,0.45);letter-spacing:0.04em}
+.art-meta-item strong{color:rgba(255,255,255,0.75)}
 
-  body {
-    background: var(--cream);
-    color: var(--ink);
-    font-family: 'Source Serif 4', Georgia, serif;
-    font-weight: 300;
-    line-height: 1.85;
-  }
+.art-body{max-width:800px;margin:0 auto;padding:60px 24px 88px}
+.chapeau{font-size:1.1rem;color:var(--navy);line-height:1.8;border-left:3px solid var(--gold);padding-left:22px;margin-bottom:48px;font-style:italic;text-align:justify}
+.art-body h2{font-family:'Zilla Slab',serif;font-size:1.6rem;font-weight:700;color:var(--navy);margin:56px 0 18px;line-height:1.3}
+.art-body h3{font-family:'DM Sans',sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--laterite);margin:32px 0 12px}
+.art-body p{margin-bottom:22px;font-size:1rem;line-height:1.85;text-align:justify}
+.art-body a{color:var(--teal)}
+.art-body ul.liste{margin:0 0 22px 22px}
+.art-body ul.liste li{margin-bottom:8px;line-height:1.75;text-align:justify}
+.note-source{font-family:'DM Sans',sans-serif;font-size:0.8rem !important;color:var(--muted);margin-top:-14px}
 
-  /* ── HEADER ── */
-  header {
-    background: var(--navy);
-    padding: 18px 40px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    border-bottom: 4px solid var(--gold);
-  }
-  .site-name {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.15rem;
-    color: #fff;
-    letter-spacing: .04em;
-  }
-  .site-tag { color: var(--gold); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; }
+.sommaire{background:#fff;border:1px solid rgba(15,76,58,0.1);border-top:3px solid var(--laterite);border-radius:6px;padding:22px 26px;margin:0 0 44px}
+.sommaire .som-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;text-align:left}
+.sommaire ol{padding-left:20px;columns:2;column-gap:32px}
+.sommaire li{font-family:'DM Sans',sans-serif;font-size:0.84rem;line-height:1.55;margin-bottom:6px;break-inside:avoid}
+.sommaire a{color:var(--navy);text-decoration:none}
+.sommaire a:hover{color:var(--laterite)}
 
-  /* ── HERO ── */
-  .hero {
-    background: var(--navy);
-    padding: 64px 40px 52px;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-  }
-  .hero::before {
-    content: '';
-    position: absolute; inset: 0;
-    background: repeating-linear-gradient(
-      45deg,
-      transparent, transparent 18px,
-      rgba(212,160,23,.07) 18px, rgba(212,160,23,.07) 19px
-    );
-  }
-  .rubrique {
-    display: inline-block;
-    font-family: 'Source Serif 4', serif;
-    font-size: .72rem;
-    letter-spacing: .18em;
-    text-transform: uppercase;
-    color: var(--gold);
-    border: 1px solid var(--gold);
-    padding: 4px 14px;
-    margin-bottom: 28px;
-    position: relative;
-  }
-  .hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(1.9rem, 4vw, 2.9rem);
-    font-weight: 900;
-    color: #fff;
-    line-height: 1.25;
-    max-width: 820px;
-    margin: 0 auto 18px;
-    position: relative;
-  }
-  .hero h1 em { color: var(--gold); font-style: normal; }
-  .hero .chapeau {
-    font-size: 1.05rem;
-    color: rgba(255,255,255,.75);
-    max-width: 640px;
-    margin: 0 auto 32px;
-    line-height: 1.7;
-    position: relative;
-  }
-  .meta {
-    font-size: .78rem;
-    color: rgba(255,255,255,.45);
-    letter-spacing: .06em;
-    text-transform: uppercase;
-    position: relative;
-  }
-  .meta span { color: var(--gold); }
+.definition-box{background:var(--emerald);border-radius:8px;padding:28px 32px;margin:36px 0;border-bottom:2px solid rgba(224,153,107,0.3)}
+.definition-box .def-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.definition-box p{color:rgba(255,255,255,0.85);font-size:1rem;line-height:1.8;margin-bottom:0;text-align:justify}
+.definition-box strong{color:var(--gold)}
 
-  /* ── BODY LAYOUT ── */
-  .container {
-    max-width: 780px;
-    margin: 0 auto;
-    padding: 60px 30px 80px;
-  }
+.reglementaire{background:#fff;border:1px solid rgba(15,76,58,0.1);border-top:3px solid var(--laterite);border-radius:6px;padding:22px 26px;margin:32px 0}
+.reglementaire .reg-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--laterite);margin-bottom:10px}
+.reglementaire p{font-size:0.95rem;line-height:1.78;margin-bottom:10px;text-align:justify}
+.reglementaire p:last-child{margin-bottom:0}
 
-  /* ── LEAD ── */
-  .lead {
-    font-size: 1.18rem;
-    font-weight: 400;
-    color: var(--navy);
-    border-left: 4px solid var(--gold);
-    padding: 18px 24px;
-    background: rgba(212,160,23,.07);
-    border-radius: 0 6px 6px 0;
-    margin-bottom: 48px;
-    line-height: 1.75;
-  }
+.evolution-box{background:rgba(224,153,107,0.09);border-left:3px solid var(--gold);border-radius:4px;padding:22px 26px;margin:32px 0}
+.evolution-box .evo-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--laterite);margin-bottom:10px}
+.evolution-box p{font-size:0.95rem;line-height:1.78;color:var(--text);margin-bottom:10px;text-align:justify}
+.evolution-box p:last-child{margin-bottom:0}
 
-  /* ── SECTION ── */
-  section { margin-bottom: 52px; }
-  h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.45rem;
-    font-weight: 700;
-    color: var(--navy);
-    margin-bottom: 20px;
-    padding-bottom: 10px;
-    border-bottom: 2px solid var(--rule);
-  }
-  h2 .num {
-    display: inline-block;
-    background: var(--gold);
-    color: #fff;
-    font-size: .78rem;
-    font-family: 'Source Serif 4', serif;
-    padding: 2px 8px;
-    border-radius: 3px;
-    margin-right: 10px;
-    vertical-align: middle;
-    letter-spacing: .04em;
-  }
-  p { margin-bottom: 18px; font-size: 1rem; }
+.inspecteur-box{background:#fff;border:1px solid rgba(14,107,124,0.25);border-left:4px solid var(--teal);border-radius:4px;padding:22px 26px;margin:32px 0}
+.inspecteur-box .insp-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.inspecteur-box p{font-size:0.95rem;line-height:1.78;margin-bottom:10px;text-align:justify}
+.inspecteur-box p:last-child{margin-bottom:0}
+.inspecteur-box ul{margin:0 0 6px 20px}
+.inspecteur-box li{font-size:0.93rem;line-height:1.7;margin-bottom:6px;text-align:justify}
 
-  /* ── PULL QUOTE ── */
-  .pull-quote {
-    background: var(--navy);
-    color: #fff;
-    padding: 32px 36px;
-    margin: 40px 0;
-    border-radius: 4px;
-    position: relative;
-  }
-  .pull-quote::before {
-    content: '\201C';
-    font-family: 'Playfair Display', serif;
-    font-size: 5rem;
-    color: var(--gold);
-    line-height: 1;
-    position: absolute;
-    top: 8px; left: 24px;
-    opacity: .6;
-  }
-  .pull-quote p {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.18rem;
-    font-style: italic;
-    line-height: 1.6;
-    padding-left: 28px;
-    margin-bottom: 12px;
-    color: #fff;
-  }
-  .pull-quote cite {
-    font-size: .8rem;
-    color: var(--gold);
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    padding-left: 28px;
-  }
+.table-wrap{overflow-x:auto;margin:30px 0}
+.miroir-table{width:100%;border-collapse:collapse;margin:30px 0;font-size:0.9rem;background:#fff}
+.table-wrap .miroir-table{margin:0}
+.miroir-table th{font-family:'DM Sans',sans-serif;font-size:0.66rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:12px 16px;text-align:left;background:var(--emerald);color:#fff}
+.miroir-table th.th-ia{background:var(--teal)}
+.miroir-table th.th-ief{background:var(--laterite)}
+.miroir-table th.th-n{background:var(--emerald)}
+.miroir-table td{padding:13px 16px;border-bottom:1px solid rgba(15,76,58,0.1);vertical-align:top;line-height:1.6}
+.miroir-table td.td-ia{background:rgba(14,107,124,0.04)}
+.miroir-table td.td-ief{background:rgba(168,70,29,0.04)}
+.miroir-table td.td-art{font-family:'DM Sans',sans-serif;font-size:0.76rem;color:var(--muted);white-space:nowrap}
+.miroir-table td.td-per{font-family:'DM Sans',sans-serif;font-size:0.8rem;font-weight:600;color:var(--navy);min-width:140px}
+.miroir-table tr:last-child td{border-bottom:none}
 
-  /* ── ENCADRÉ KÉDOUGOU ── */
-  .encadre {
-    border: 2px solid var(--gold);
-    padding: 28px 32px;
-    margin: 40px 0;
-    border-radius: 4px;
-    background: rgba(15,76,58,.04);
-  }
-  .encadre .encadre-titre {
-    font-family: 'Playfair Display', serif;
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--navy);
-    margin-bottom: 14px;
-    text-transform: uppercase;
-    letter-spacing: .06em;
-  }
-  .encadre p { font-size: .96rem; color: var(--mid); }
+.competences-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:32px 0;border:1px solid rgba(15,76,58,0.12);border-radius:6px;overflow:hidden;background:#fff}
+.comp-col{padding:22px 24px}
+.comp-col.ia{border-right:1px solid rgba(15,76,58,0.1);border-top:3px solid var(--teal)}
+.comp-col.ief{border-top:3px solid var(--laterite)}
+.comp-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:14px}
+.comp-col.ia .comp-label{color:var(--teal)}
+.comp-col.ief .comp-label{color:var(--laterite)}
+.comp-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.comp-col ul li{font-family:'DM Sans',sans-serif;font-size:0.85rem;line-height:1.5;padding-left:14px;position:relative}
+.comp-col ul li::before{content:'';position:absolute;left:0;top:7px;width:5px;height:5px;border-radius:50%}
+.comp-col.ia ul li::before{background:var(--teal)}
+.comp-col.ief ul li::before{background:var(--laterite)}
 
-  /* ── LIST ── */
-  ul.article-list {
-    list-style: none;
-    padding: 0;
-    margin: 18px 0 24px;
-  }
-  ul.article-list li {
-    padding: 9px 0 9px 26px;
-    position: relative;
-    font-size: .98rem;
-    border-bottom: 1px solid var(--rule);
-  }
-  ul.article-list li:last-child { border-bottom: none; }
-  ul.article-list li::before {
-    content: '▸';
-    color: var(--gold);
-    position: absolute;
-    left: 0;
-    font-size: .85rem;
-    top: 10px;
-  }
+.formule{font-family:'DM Sans',sans-serif;font-size:0.92rem;background:#fff;border:1px dashed rgba(15,76,58,0.3);border-radius:4px;padding:14px 18px;margin:0 0 22px;text-align:center;color:var(--navy)}
 
-  /* ── CONCLUSION ── */
-  .conclusion {
-    background: linear-gradient(135deg, var(--navy) 0%, #001a3d 100%);
-    color: #fff;
-    padding: 40px;
-    border-radius: 6px;
-    margin-top: 56px;
-  }
-  .conclusion h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.25rem;
-    color: var(--gold);
-    margin-bottom: 18px;
-  }
-  .conclusion p { color: rgba(255,255,255,.85); margin-bottom: 16px; }
+.faq-block{margin:44px 0}
+.faq-item{background:#fff;border:1px solid rgba(15,76,58,0.1);border-top:3px solid transparent;border-radius:6px;padding:20px 24px;margin-bottom:12px}
+.faq-item:hover{border-top-color:var(--laterite)}
+.faq-q{font-family:'Zilla Slab',serif;font-size:1.05rem;font-weight:600;color:var(--navy);margin-bottom:8px !important}
+.faq-a{font-size:0.93rem !important;line-height:1.78;margin-bottom:0 !important}
 
-  /* ── AUTHOR ── */
-  .author-card {
-    display: flex;
-    gap: 20px;
-    align-items: flex-start;
-    margin-top: 56px;
-    padding: 28px;
-    border: 1px solid var(--rule);
-    border-radius: 6px;
-  }
-  .author-icon {
-    width: 54px; height: 54px;
-    background: var(--navy);
-    border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0;
-    font-family: 'Playfair Display', serif;
-    font-size: 1.4rem;
-    color: var(--gold);
-    font-weight: 700;
-  }
-  .author-info small { display: block; color: var(--mid); font-size: .8rem; margin-bottom: 4px; letter-spacing: .05em; text-transform: uppercase; }
-  .author-info strong { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--navy); display: block; margin-bottom: 6px; }
-  .author-info p { font-size: .88rem; color: var(--mid); margin-bottom: 0; line-height: 1.6; }
+.biblio{background:rgba(15,76,58,0.03);border:1px solid rgba(15,76,58,0.1);border-radius:6px;padding:22px 26px;margin:36px 0}
+.biblio .biblio-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.biblio p{font-size:0.86rem;line-height:1.7;color:var(--muted);margin-bottom:10px;text-align:left}
+.biblio p:last-child{margin-bottom:0}
 
-  /* ── FOOTER ── */
-  footer {
-    background: var(--navy);
-    color: rgba(255,255,255,.5);
-    text-align: center;
-    padding: 28px;
-    font-size: .78rem;
-    letter-spacing: .06em;
-    border-top: 3px solid var(--gold);
-  }
-  footer a { color: var(--gold); text-decoration: none; }
+.lire-aussi{background:#fff;border:1px solid rgba(15,76,58,0.1);border-radius:6px;padding:22px 26px;margin:40px 0}
+.lire-aussi .lire-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.lire-aussi ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.lire-aussi ul li a{font-family:'DM Sans',sans-serif;font-size:0.88rem;color:var(--navy);text-decoration:none;font-weight:500}
+.lire-aussi ul li a:hover{color:var(--laterite)}
 
-  @media (max-width: 600px) {
-    header { padding: 14px 20px; }
-    .hero { padding: 44px 22px 38px; }
-    .container { padding: 40px 20px 60px; }
-    .pull-quote { padding: 24px 22px; }
-    .conclusion { padding: 28px 22px; }
-    .author-card { flex-direction: column; }
-  }
+.conclusion{background:var(--emerald);border-radius:8px;padding:36px 40px;margin-top:52px;border-bottom:2px solid rgba(224,153,107,0.3)}
+.art-body .conclusion h2{font-family:'Zilla Slab',serif;font-size:1.35rem;color:var(--gold);margin:0 0 16px}
+.conclusion p{color:rgba(255,255,255,0.78);margin-bottom:18px}
+.signature{font-family:'Zilla Slab',serif;font-style:italic;font-size:1.05rem;color:var(--emerald);text-align:right;margin:28px 0 8px}
+.conclusion p:last-child{margin-bottom:0}
+
+.share-block{margin-top:48px;padding-top:28px;border-top:1px solid rgba(15,76,58,0.1);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.share-label{font-family:'DM Sans',sans-serif;font-size:0.68rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted)}
+.sh-btn{font-family:'DM Sans',sans-serif;font-size:0.78rem;font-weight:600;padding:9px 18px;border-radius:4px;text-decoration:none;color:#fff}
+
+footer{background:var(--emerald);padding:56px 0 28px}
+.footer-inner{max-width:1180px;margin:0 auto;padding:0 40px;display:grid;gap:60px;margin-bottom:40px}
+.fbrand{font-family:'Zilla Slab',serif;font-size:1.1rem;font-weight:700;color:var(--gold);margin-bottom:12px}
+.flinks{list-style:none}
+.flinks li{margin-bottom:8px}
+.flinks a{font-size:0.85rem;color:rgba(255,255,255,0.45);text-decoration:none;transition:color 0.2s}
+.flinks a:hover{color:var(--gold)}
+.footer-bottom{max-width:1180px;margin:0 auto;padding:24px 40px 0;border-top:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-bottom span{font-family:'DM Sans',sans-serif;font-size:0.72rem;color:rgba(255,255,255,0.3)}
+
+@media(max-width:900px){
+  .masthead{padding:0.7rem 20px 0}
+  .nav-links{display:none}
+  .nav-toggle{display:flex}
+  .container{padding:0 20px}
+  .footer-inner{grid-template-columns:1fr !important;gap:28px}
+  .hero h1{font-size:1.8rem}
+  .art-body{padding:44px 20px 64px}
+  .conclusion{padding:28px 24px}
+  .miroir-table{font-size:0.8rem}
+  .miroir-table th,.miroir-table td{padding:9px 10px}
+}
+@media(max-width:620px){
+  .competences-grid{grid-template-columns:1fr}
+  .comp-col.ia{border-right:none}
+  .sommaire ol{columns:1}
+  .masthead-row1 span:last-child{display:none}
+}
+button.nav-toggle{background:none;border:none}
+.eyebrow ol{list-style:none;display:flex;flex-wrap:wrap;gap:0 8px;padding:0;margin:0}
+.eyebrow li+li::before{content:'·';margin-right:8px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.citation{font-family:'Zilla Slab',serif;font-size:1.18rem;font-style:italic;color:var(--emerald);border-left:3px solid var(--laterite);padding:6px 0 6px 22px;margin:34px 0;line-height:1.6;text-align:left !important}
+.citation-source{display:block;font-family:'DM Sans',sans-serif;font-style:normal;font-size:0.78rem;color:var(--muted);margin-top:10px;line-height:1.5}
+.art-body p.citation{font-size:1.18rem;line-height:1.6;margin:34px 0}
+.art-body a.sh-btn{color:#fff}
+.art-body p.signature{text-align:right}
 </style>
 <meta name="description" content="L'interaction professionnelle entre collègues enseignants comme levier de développement. Partage du savoir, solidarité et culture de la Stivation."/>
 <link rel="canonical" href="https://lecouloirdusavoir.com/interactions-enseignants.html">
@@ -311,214 +201,188 @@ gtag('config', 'G-9SDJVY86L2');
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "L'interaction professionnelle entre enseignants", "description": "L'interaction professionnelle entre collègues enseignants comme levier de développement. Partage du savoir, solidarité et culture de la Stivation.", "url": "https://lecouloirdusavoir.com/interactions-enseignants.html", "mainEntityOfPage": "https://lecouloirdusavoir.com/interactions-enseignants.html", "inLanguage": "fr", "image": "https://lecouloirdusavoir.com/og-image.jpg", "author": {"@type": "Person", "@id": "https://lecouloirdusavoir.com/#mbm", "name": "Mouhamadou Bamba Mbaye", "url": "https://lecouloirdusavoir.com/a-propos.html"}, "publisher": {"@type": "Organization", "@id": "https://lecouloirdusavoir.com/#organization", "name": "Le Couloir du Savoir", "url": "https://lecouloirdusavoir.com/", "logo": {"@type": "ImageObject", "url": "https://lecouloirdusavoir.com/og-image.jpg"}}}</script>
 </head>
 <body>
+<div class="masthead">
+<div class="masthead-row1">
+<span>Cadre de réflexion &amp; d'encadrement · depuis 2010</span>
+<span>lecouloirdusavoir.com</span>
+</div>
+<div class="masthead-row2">
+<a class="nav-brand" href="index.html">Le Couloir <span>du Savoir</span></a>
+<ul class="nav-links">
+<li><a href="index.html#about">Le Site</a></li>
+<li><a href="index.html#concepts">Concepts</a></li>
+<li><a href="index.html#publications" class="active">Articles &amp; Contributions</a></li>
+<li><a href="creaq.html">CREAQ</a></li>
+<li><a href="lu-pour-vous.html">Lu pour Vous</a></li>
+<li><a href="ressources.html">Ressources</a></li>
+<li><a href="espace-inspecteurs.html">Inspecteurs</a></li>
+<li><a href="espace-rh-management.html">RH &amp; Management</a></li>
+<li><a href="partenariats.html">Partenariats</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+<li><a href="a-propos.html">À propos</a></li>
+</ul>
+<button type="button" class="nav-toggle" onclick="toggleNav()" aria-label="Ouvrir le menu" aria-controls="mn"><span></span><span></span><span></span></button>
+</div>
+</div>
+<div class="mobile-nav" id="mn">
+<a href="index.html">Accueil</a>
+<a href="index.html#publications">Articles &amp; Contributions</a>
+<a href="creaq.html">CREAQ</a>
+<a href="lu-pour-vous.html">Lu pour Vous</a>
+<a href="ressources.html">Ressources</a>
+<a href="espace-inspecteurs.html">Inspecteurs</a>
+<a href="espace-rh-management.html">RH &amp; Management</a>
+<a href="partenariats.html">Partenariats</a>
+<a href="a-propos.html">À propos</a>
+</div>
 
-<!-- HEADER -->
-<header>
-  <div>
-    <div class="site-name">Le Couloir du Savoir</div>
-    <div class="site-tag">Éducation · Pédagogie · Terrain</div>
-  </div>
+<header class="hero">
+<div class="container">
+<div class="hero-inner">
+<nav class="eyebrow" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="index.html#publications">Articles</a></li><li>Vie professionnelle</li></ol></nav>
+<h1>L'interaction professionnelle :<br><em>figure de métier de l'enseignant</em></h1>
+<div class="art-meta">
+<span class="art-meta-item"><strong>MBM</strong> · Le Couloir du Savoir</span>
+<span class="art-meta-item">Mis à jour le <time datetime="2026-12-23">23 décembre 2026</time></span>
+<span class="art-meta-item">Lecture : 5 min</span>
+</div>
+</div>
+</div>
 </header>
 
-<!-- HERO -->
-<div class="hero">
-  <div class="rubrique">Vie professionnelle des enseignants</div>
-  <h1>L'interaction professionnelle : <em>figure de métier</em> de l'enseignant</h1>
-  <p class="chapeau">
-    Partage du savoir, solidarité et respect mutuel constituent les piliers d'un collectif enseignant fort.
-    Ce capital relationnel accélère la maturité professionnelle et transforme chaque école en communauté apprenante.
-  </p>
-  <div class="meta">Par <span>MBM</span> · lecouloirdusavoir.com</div>
-</div>
+<main class="art-body" id="contenu">
 
-<!-- BODY -->
-<div class="container">
+  <p class="chapeau">Partage du savoir, solidarité et respect mutuel constituent les piliers d'un collectif enseignant fort. Ce capital relationnel accélère la maturité professionnelle et transforme chaque école en communauté apprenante.</p>
 
-  <!-- LEAD -->
-  <p class="lead">
-    Il ressort de l'analyse de nombreuses situations scolaires qu'un enseignant isolé est un enseignant ralenti.
-    À l'inverse, un enseignant qui interagit, échange et partage progresse plus vite, pratique mieux et s'épanouit davantage.
-    Les relations interpersonnelles positives au sein d'une même école ne relèvent pas du hasard :
-    elles se construisent, se cultivent et se défendent comme un bien collectif précieux.
-  </p>
+  <nav class="sommaire" aria-label="Sommaire">
+    <p class="som-label">Sommaire</p>
+    <ol>
+      <li><a href="#individualisme">L'individualisme : une entrave au développement professionnel</a></li>
+      <li><a href="#partage">Le partage des connaissances : un acte professionnel et éthique</a></li>
+      <li><a href="#entraide">Entraide, solidarité et respect mutuel : les trois piliers du collectif</a></li>
+      <li><a href="#maturite">Les interactions comme accélérateur de maturité professionnelle</a></li>
+      <li><a href="#figure-de-metier">Faire de l'interaction la figure de métier de l'enseignant</a></li>
+    </ol>
+  </nav>
 
-  <!-- SECTION 1 -->
-  <section>
-    <h2><span class="num">01</span> L'individualisme : une entrave au développement professionnel</h2>
-    <p>
-      Certains enseignants gardent jalousement leurs fiches de préparation, leurs astuces pédagogiques et leurs réussites de classe.
-      Cette posture peut sembler naturelle. Elle est pourtant contre-productive.
-    </p>
-    <p>
-      Certes, chaque enseignant est unique dans sa manière d'enseigner, mais il faut considérer que le métier s'apprend aussi dans le regard de l'autre.
-      Un collègue qui observe, commente et questionne offre un miroir que nulle formation initiale ne peut remplacer.
-    </p>
-    <p>
-      Par conséquent, l'individualisme appauvrit l'ensemble de l'équipe pédagogique.
-      Il prive les jeunes enseignants d'une transmission vivante. Il prive les enseignants expérimentés d'un regard neuf et stimulant.
-      Dans les deux cas, l'élève en subit les conséquences.
-    </p>
+  <p>Un enseignant isolé avance lentement. Celui qui échange avec ses collègues progresse plus vite, pratique mieux et s'épanouit davantage : bien des situations scolaires le confirment. Mais les bonnes relations au sein d'une école ne viennent pas toutes seules. Elles se construisent, s'entretiennent et se défendent comme un bien commun.</p>
 
-    <div class="pull-quote">
-      <p>Un enseignant qui ne partage pas son savoir retient deux fois son élève : il freine celui qui apprend et celui qui aurait pu apprendre de lui.</p>
-      <cite>Principe observé sur le terrain, IEF Kédougou</cite>
-    </div>
-  </section>
+  <h2 id="individualisme">L'individualisme : une entrave au développement professionnel</h2>
+  <p>Certains enseignants gardent jalousement leurs fiches de préparation, leurs astuces et leurs réussites de classe. Le réflexe peut sembler naturel. Il dessert pourtant tout le monde, à commencer par eux.</p>
+  <p>Chacun a sa manière d'enseigner, et c'est heureux. Le métier s'apprend aussi dans le regard de l'autre. Un collègue qui observe, commente et questionne nous renvoie une image de notre pratique qu'aucune formation initiale ne peut donner.</p>
+  <p>Quand chacun se replie sur soi, l'équipe s'appauvrit. Les plus jeunes perdent une transmission vivante ; les plus anciens, un regard neuf sur leur travail. Au bout du compte, l'élève en paie le prix.</p>
+  <p class="citation">« Un enseignant qui ne partage pas son savoir retient deux fois son élève : il freine celui qui apprend et celui qui aurait pu apprendre de lui. »<span class="citation-source">Principe observé sur le terrain, IEF Kédougou</span></p>
 
-  <!-- SECTION 2 -->
-  <section>
-    <h2><span class="num">02</span> Le partage des connaissances : un acte professionnel et éthique</h2>
-    <p>
-      Au regard des pratiques observées dans les établissements, il apparaît pertinent de distinguer deux types d'enseignants.
-      Le premier cumule des savoirs pour lui seul. Le second les met en circulation, les enrichit au contact des autres et revient transformé.
-    </p>
-    <p>
-      Partager une fiche, expliquer une méthode, présenter une ressource numérique : ces gestes simples produisent des effets durables.
-      Cette observation met en lumière l'importance d'un savoir partagé dans la construction d'une identité professionnelle collective.
-    </p>
-    <p>
-      Loin de se limiter à un simple échange de documents, le partage des connaissances entre collègues devient un acte éthique.
-      Il traduit une conception généreuse du métier : je m'améliore en aidant l'autre à s'améliorer.
-      L'humilité est ici une force, non une faiblesse.
-    </p>
+  <h2 id="partage">Le partage des connaissances : un acte professionnel et éthique</h2>
+  <p>Dans les écoles, on rencontre deux attitudes. Il y a celui qui accumule des savoirs pour lui seul. Et il y a celui qui les fait circuler, les enrichit au contact des autres et en revient transformé.</p>
+  <p>Partager une fiche, expliquer une méthode, présenter une ressource numérique : ces gestes sont simples et leurs effets durent. À force de mettre les savoirs en commun, une équipe finit par se reconnaître dans une même façon d'exercer le métier.</p>
+  <p>Le partage engage aussi une éthique. Donner sa fiche à un collègue, c'est accepter une idée généreuse du métier : je m'améliore en aidant l'autre à s'améliorer. Il y faut de l'humilité, et cette humilité est une force.</p>
+  <ul class="liste">
+    <li>Proposer spontanément une ressource utile à un collègue en difficulté.</li>
+    <li>Partager les retours d'une visite de classe ou d'une formation reçue.</li>
+    <li>Co-construire des séquences pédagogiques adaptées au contexte local.</li>
+    <li>Accueillir les pratiques d'un nouveau collègue sans jugement ni condescendance.</li>
+    <li>Valoriser publiquement la réussite d'un pair au sein de l'équipe.</li>
+  </ul>
 
-    <ul class="article-list">
-      <li>Proposer spontanément une ressource utile à un collègue en difficulté.</li>
-      <li>Partager les retours d'une visite de classe ou d'une formation reçue.</li>
-      <li>Co-construire des séquences pédagogiques adaptées au contexte local.</li>
-      <li>Accueillir les pratiques d'un nouveau collègue sans jugement ni condescendance.</li>
-      <li>Valoriser publiquement la réussite d'un pair au sein de l'équipe.</li>
+  <h2 id="entraide">Entraide, solidarité et respect mutuel : les trois piliers du collectif</h2>
+  <p>Dans une zone rurale isolée, l'enseignant a peu de ressources extérieures sur lesquelles s'appuyer. Son principal capital, ce sont les collègues qui l'entourent.</p>
+  <p>La solidarité tient à de petits gestes quotidiens. Un collègue est absent : on couvre sa classe. Une activité de projet se prépare : on y contribue sans en être responsable. Un débutant arrive : on l'accompagne avant qu'il ne le demande.</p>
+  <p>Rien de tout cela ne tient sans respect mutuel. Là où il manque, le partage tourne à la compétition ; là où il existe, il devient coopération. Respecter un collègue n'oblige pas à être d'accord avec lui sur tout. Il suffit de l'écouter, de prendre ses idées au sérieux et de lui faire confiance dans son travail.</p>
+
+  <div class="evolution-box">
+    <p class="evo-label">Terrain · IEF Kédougou : quand le contexte oblige à l'unité</p>
+    <p>Dans la région de Kédougou, les conditions de travail sont particulièrement exigeantes : éloignement géographique, accès limité aux ressources pédagogiques, parfois absence d'électricité ou de connectivité. L'isolement professionnel y menace directement la qualité de l'enseignement.</p>
+    <p>Les écoles où l'on se parle régulièrement (échanges informels, concertations pédagogiques, sorties de terrain communes) ont une meilleure ambiance de travail et des résultats plus solides. Le collectif compense ce qu'aucun ne pourrait trouver seul. À Kédougou, travailler ensemble est une stratégie de survie professionnelle.</p>
+  </div>
+
+  <h2 id="maturite">Les interactions comme accélérateur de maturité professionnelle</h2>
+  <p>De toutes les formes d'accompagnement informel, l'échange entre collègues est la meilleure. Il fait mûrir les jeunes enseignants bien au-delà de ce que leur apportent les stages et les formations traditionnelles.</p>
+  <p>La formation initiale garde toute son utilité. L'enseignant compétent se forge cependant dans le quotidien de la classe, observé et commenté à plusieurs. Entouré de collègues généreux, un débutant apprend en quelques mois ce qu'il mettrait des années à découvrir seul.</p>
+  <p>Une erreur racontée aux autres devient une leçon pour tous. Une réussite expliquée devient un modèle que chacun peut reprendre. Quelle que soit son expérience, l'enseignant est alors tour à tour apprenant et formateur.</p>
+  <p class="citation">« Le sentiment du devoir accompli se vit deux fois : une première fois dans sa propre classe, une seconde fois quand on voit un collègue progresser grâce à ce qu'on lui a transmis. »<span class="citation-source">Témoignage recueilli lors d'une concertation pédagogique, Kédougou 2025</span></p>
+
+  <h2 id="figure-de-metier">Faire de l'interaction la figure de métier de l'enseignant</h2>
+  <p>L'interaction professionnelle passe encore pour un supplément d'âme, réservé aux bonnes périodes. Elle devrait être une norme, inscrite dans l'exercice même du métier.</p>
+  <p>Il faut pour cela lui donner des temps reconnus dans l'établissement : réunions pédagogiques régulières, groupes de travail thématiques, tutorat entre pairs, journaux de bord partagés. Ces dispositifs sont simples, et ils installent les échanges dans la durée.</p>
+  <p>La responsabilité du directeur d'école est ici particulière. À lui d'accorder du temps, d'ouvrir l'espace, de soutenir ceux qui se lancent. Un enseignant qui prend l'initiative de partager mérite de la reconnaissance, pas de la méfiance.</p>
+  <p>Les réunions et les groupes de travail ne suffiront pas si les habitudes restent les mêmes. Être généreux de son savoir, disponible pour le collègue en difficulté, humble devant la réussite de l'autre : à cela se reconnaît une équipe qui construit son année ensemble au lieu de la subir.</p>
+
+  <div class="lire-aussi">
+    <p class="lire-label">À lire aussi</p>
+    <ul>
+      <li><a href="conflits-equipe-pedagogique.html">Conflits dans l'équipe pédagogique et réussite des élèves</a></li>
+      <li><a href="psychologie-enseignant-motivation-bien-etre.html">Psychologie de l'enseignant : motivation et bien-être</a></li>
     </ul>
-  </section>
-
-  <!-- SECTION 3 -->
-  <section>
-    <h2><span class="num">03</span> Entraide, solidarité et respect mutuel : les trois piliers du collectif</h2>
-    <p>
-      C'est dans ce contexte que l'entraide prend toute sa valeur.
-      Un enseignant en zone rurale isolée ne peut compter sur un bassin dense de ressources externes.
-      Son principal capital, c'est l'équipe enseignante qui l'entoure.
-    </p>
-    <p>
-      La solidarité se manifeste dans les petits gestes quotidiens.
-      Un collègue absent : on couvre sa classe. Une activité de projet : on y contribue même sans en être responsable.
-      Un enseignant débutant : on l'accompagne sans attendre qu'on nous le demande.
-    </p>
-    <p>
-      Ces résultats tendent à démontrer que le respect mutuel est la condition première de toute interaction féconde.
-      Sans respect, le partage se transforme en compétition. Avec lui, il devient coopération.
-      Il convient de nuancer ce propos en précisant que le respect ne signifie pas l'accord sur tout :
-      il signifie la capacité à écouter l'autre, à considérer ses idées et à lui faire confiance dans son travail.
-    </p>
-  </section>
-
-  <!-- ENCADRÉ KÉDOUGOU -->
-  <div class="encadre">
-    <div class="encadre-titre">📍 Terrain · IEF Kédougou : quand le contexte oblige à l'unité</div>
-    <p>
-      La région de Kédougou présente des conditions de travail particulièrement exigeantes : éloignement géographique,
-      accès limité aux ressources pédagogiques, parfois absence d'électricité ou de connectivité.
-      Dans ce contexte, l'isolement professionnel est un risque réel pour la qualité de l'enseignement.
-    </p>
-    <p style="margin-top:12px;">
-      Les établissements où les enseignants interagissent régulièrement (échanges informels,
-      concertations pédagogiques, sorties de terrain communes) affichent une ambiance de travail plus positive
-      et des résultats plus solides. Le collectif compense ce que les ressources individuelles ne peuvent offrir seules.
-      À Kédougou, l'interaction n'a rien d'un luxe, elle est une stratégie de survie professionnelle.
-    </p>
   </div>
 
-  <!-- SECTION 4 -->
-  <section>
-    <h2><span class="num">04</span> Les interactions comme accélérateur de maturité professionnelle</h2>
-    <p>
-      D'un point de vue stratégique, les interactions positives constituent le meilleur dispositif d'accompagnement professionnel informel.
-      Elles accélèrent la maturité des jeunes enseignants bien au-delà des stages et des formations traditionnelles.
-    </p>
-    <p>
-      Bien que la formation initiale soit pertinente, l'expérience du terrain partagée entre collègues suggère que c'est
-      dans le quotidien de la classe, observé et commenté ensemble, que se forge l'enseignant compétent.
-      Un débutant entouré de collègues généreux progresse en quelques mois ce qu'il lui faudrait des années à découvrir seul.
-    </p>
-    <p>
-      En d'autres termes, l'interaction professionnelle agit comme un catalyseur.
-      Elle transforme l'erreur individuelle en apprentissage collectif. Elle transforme la réussite isolée en modèle partagé.
-      Dans cette perspective, chaque enseignant devient à la fois apprenant et formateur, quel que soit son niveau d'expérience.
-    </p>
-
-    <div class="pull-quote">
-      <p>Le sentiment du devoir accompli se vit deux fois : une première fois dans sa propre classe, une seconde fois quand on voit un collègue progresser grâce à ce qu'on lui a transmis.</p>
-      <cite>Témoignage recueilli lors d'une concertation pédagogique, Kédougou 2025</cite>
-    </div>
-  </section>
-
-  <!-- SECTION 5 -->
-  <section>
-    <h2><span class="num">05</span> Faire de l'interaction la figure de métier de l'enseignant</h2>
-    <p>
-      L'interaction professionnelle ne doit plus être perçue comme un supplément d'âme réservé aux bonnes périodes.
-      Elle doit devenir une norme professionnelle, une posture constitutive du métier d'enseignant.
-    </p>
-    <p>
-      Cette observation met en lumière la nécessité d'institutionnaliser les temps d'échange au sein des établissements.
-      Réunions pédagogiques régulières, groupes de travail thématiques, tutorat entre pairs, journaux de bord partagés :
-      ces dispositifs simples structurent les interactions et leur donnent un cadre durable.
-    </p>
-    <p>
-      Par conséquent, les directeurs d'école portent une responsabilité particulière.
-      Ils doivent créer les conditions de ces interactions : accorder du temps, ouvrir l'espace, valoriser les initiateurs.
-      Un enseignant qui prend l'initiative de partager mérite reconnaissance, et non méfiance.
-    </p>
-    <p>
-      Au-delà des structures formelles, c'est une culture qui doit s'installer.
-      La générosité dans le partage du savoir, la disponibilité envers le collègue en difficulté, l'humilité face à la réussite de l'autre :
-      ces valeurs font la différence entre une équipe pédagogique qui subit l'année scolaire et une équipe qui la construit ensemble.
-    </p>
-  </section>
-
-  <!-- CONCLUSION -->
   <div class="conclusion">
-    <h3>En guise de conclusion</h3>
-    <p>
-      Il s'agit, en définitive, de choisir une vision du métier d'enseignant.
-      Soit on l'exerce seul, derrière la porte de sa classe, avec ses ressources et ses limites propres.
-      Soit on l'exerce en communauté, nourri par les réussites et les questionnements des autres.
-    </p>
-    <p>
-      C'est dans ce contexte que les relations interpersonnelles positives prennent tout leur sens :
-      elles ne sont pas un détail de vie scolaire, elles sont le fondement d'une école qui apprend vraiment.
-    </p>
-    <p>
-      À Kédougou comme ailleurs, les enseignants qui s'engagent dans cette voie du partage et de la solidarité
-      produisent, sans le chercher, quelque chose d'essentiel : ils deviennent des modèles pour leurs élèves.
-      Car l'enfant qui voit son maître partager, coopérer et s'enrichir de l'autre apprend, lui aussi, à devenir humain.
-    </p>
-    <p>
-      <strong style="color: var(--gold);">Bannissons l'individualisme. Cultivons l'interaction. Faisons du partage une figure de métier.</strong>
-    </p>
+    <h2 id="conclusion">En guise de conclusion</h2>
+    <p>Il y a deux façons d'exercer ce métier. Seul, derrière la porte de sa classe, avec ses ressources et ses limites. Ou en communauté, nourri par les réussites et les questions des autres.</p>
+    <p>Le choix engage plus que l'ambiance de la salle des maîtres. Une école où les adultes apprennent les uns des autres est une école qui apprend vraiment.</p>
+    <p>À Kédougou comme ailleurs, les enseignants qui choisissent le partage deviennent, sans le chercher, des modèles pour leurs élèves. L'enfant qui voit son maître coopérer et s'enrichir de l'autre apprend, lui aussi, à devenir humain.</p>
+    <p><strong style="color:var(--gold)">Bannissons l'individualisme. Cultivons l'interaction. Faisons du partage une figure de métier.</strong></p>
   </div>
 
-  <!-- AUTHOR -->
-  <div class="author-card">
-    <div class="author-icon">B</div>
-    <div class="author-info">
-      <small>Auteur</small>
-      <strong>MBM · lecouloirdusavoir.com</strong>
-      <p>
-        Fondateur du modèle pédagogique Stivation et de la plateforme 
-        <em>lecouloirdusavoir.com</em>.
-        Spécialiste du développement professionnel des enseignants en contexte subsaharien.
-      </p>
-    </div>
+  <p class="signature">MBM · Le Couloir du Savoir</p>
+
+  <div class="share-block">
+    <span class="share-label">Partager</span>
+    <a href="https://wa.me/?text=L%27interaction%20professionnelle%20entre%20enseignants%20%3A%20lecouloirdusavoir.com%2Finteractions-enseignants.html" target="_blank" rel="noopener" class="sh-btn" style="background:#25D366">WhatsApp</a>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Flecouloirdusavoir.com%2Finteractions-enseignants.html" target="_blank" rel="noopener" class="sh-btn" style="background:#1877F2">Facebook</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Flecouloirdusavoir.com%2Finteractions-enseignants.html" target="_blank" rel="noopener" class="sh-btn" style="background:#0A66C2">LinkedIn</a>
   </div>
 
-</div>
+</main>
 
-<!-- FOOTER -->
 <footer>
-  &copy; 2026 <a href="https://lecouloirdusavoir.com">lecouloirdusavoir.com</a> · Tous droits réservés.
-  Contact : <a href="https://wa.me/221763615562">WhatsApp +221 763 615 562</a>
+<div class="footer-inner" style="grid-template-columns:2fr 1fr 1fr">
+<div>
+<div class="fbrand">Le Couloir du Savoir <span style="color:rgba(255,255,255,0.4);font-style:italic;font-weight:400">· Laboratoire de la Stivation</span></div>
+<p style="font-size:0.85rem;color:rgba(255,255,255,0.4);line-height:1.7;margin-bottom:16px">Un laboratoire ouvert dédié à l'éducation et à la formation en Afrique subsaharienne. Trois concepts originaux : Stivation, CREAQ, TDI.</p>
+<a href="https://wa.me/221763615562?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20Le%20Couloir%20du%20Savoir." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;font-family:sans-serif;font-size:0.78rem;font-weight:600;padding:10px 18px;border-radius:4px;text-decoration:none">WhatsApp</a>
+</div>
+<div>
+<p style="font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:16px">Navigation</p>
+<ul class="flinks">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="index.html#publications">Articles &amp; Contributions</a></li>
+<li><a href="creaq.html">CREAQ</a></li>
+<li><a href="lu-pour-vous.html">Lu pour Vous</a></li>
+<li><a href="ressources.html">Ressources</a></li>
+<li><a href="espace-inspecteurs.html">Espace Inspecteurs</a></li>
+<li><a href="espace-rh-management.html">RH &amp; Management</a></li>
+<li><a href="a-propos.html">À propos</a></li>
+</ul>
+</div>
+<div>
+<p style="font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:16px">Textes officiels expliqués</p>
+<ul class="flinks">
+<li><a href="constitution-senegal-expliquee.html">Constitution du Sénégal</a></li>
+<li><a href="decret-2012-1276-ia-ief-explique.html">Décret IA et IEF</a></li>
+<li><a href="guide-management-lycees-colleges-explique.html">Guide de management des lycées et collèges</a></li>
+<li><a href="organisation-ief-postes-explique.html">Organisation de l'IEF</a></li>
+<li><a href="code-du-travail-2026-explique.html">Code du travail 2026</a></li>
+<li><a href="gouvernance-directions-ia-ief.html">Gouvernance des IA et IEF</a></li>
+<li><a href="pilotage-district-pedagogique-icd.html">Pilotage du district</a></li>
+<li><a href="ressources.html#textes-officiels">Décrets et textes officiels</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 <strong style="color:var(--gold)">Le Couloir du Savoir</strong> · Laboratoire de la Stivation · Afrique subsaharienne</span>
+<div style="display:flex;gap:0;height:16px;border-radius:2px;overflow:hidden"><span style="width:16px;height:16px;background:#00853F"></span><span style="width:16px;height:16px;background:#FDEF42"></span><span style="width:16px;height:16px;background:#E31B23"></span></div>
+</div>
 </footer>
-
+<script>
+function toggleNav(){document.getElementById('mn').classList.toggle('open')}
+document.querySelectorAll('a[href$=".pdf"]').forEach(function(link){
+  link.addEventListener('click',function(){
+    if(typeof gtag!=='undefined'){
+      gtag('event','file_download',{file_name:this.getAttribute('href')});
+    }
+  });
+});
+</script>
 </body>
 </html>
