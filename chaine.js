@@ -3,6 +3,14 @@
 (function () {
   var LIEN = 'https://whatsapp.com/channel/0029VbEDDjXK0IBfcDXnq91n';
 
+  // Compter les clics sur tous les liens vers la chaîne, bandeau compris
+  document.addEventListener('click', function (e) {
+    var lien = e.target.closest && e.target.closest('a[href="' + LIEN + '"]');
+    if (lien && typeof window.gtag === 'function') {
+      window.gtag('event', 'clic_chaine_whatsapp', { page_article: window.location.pathname });
+    }
+  });
+
   function poser() {
     if (document.getElementById('chaine-whatsapp')) return;
 
@@ -29,11 +37,6 @@
 
     var bouton = bloc.querySelector('a');
     bouton.href = LIEN;
-    bouton.addEventListener('click', function () {
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', 'clic_chaine_whatsapp', { page_article: window.location.pathname });
-      }
-    });
 
     // Juste avant le pied de page ; à défaut, en fin de page.
     var pieds = Array.prototype.filter.call(document.querySelectorAll('footer'), function (f) {
