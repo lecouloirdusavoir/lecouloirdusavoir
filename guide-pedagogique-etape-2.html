@@ -71,6 +71,7 @@ footer a{color:var(--gold);text-decoration:none}
 <meta name="twitter:description" content="Guide pédagogique de l'enseignement élémentaire, 2e étape (CE1-CE2), au Sénégal : édition de juillet 2016 et guide révisé, à télécharger gratuitement en PDF.">
 <meta name="twitter:image" content="https://lecouloirdusavoir.com/og-image.jpg">
 <style id="textes-justifies">.container > p,.section > p,.section li{text-align:justify!important;hyphens:auto;-webkit-hyphens:auto}</style>
+<style id="menu-mobile">.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:12px 8px;background:none;border:0}.nav-toggle span{display:block;width:22px;height:2px;background:var(--gold);border-radius:2px}.mobile-nav{display:none;background:#0F4C3A;padding:12px 24px 28px;flex-direction:column;border-bottom:1px solid rgba(224,153,107,.2)}.mobile-nav a{font-family:'DM Sans',sans-serif;font-size:.9rem;color:rgba(255,255,255,.8);text-decoration:none;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.06)}@media(max-width:900px){.nav-links{display:none!important}.nav-toggle{display:flex}.masthead-row2{align-items:center}.mobile-nav.open{display:flex}}</style>
 </head>
 <body>
 <div class="masthead">
@@ -90,7 +91,20 @@ footer a{color:var(--gold);text-decoration:none}
 <li><a href="index.html#contact">Contact</a></li>
 <li><a href="a-propos.html">À propos</a></li>
 </ul>
+<button type="button" class="nav-toggle" aria-label="Ouvrir le menu" aria-controls="mn" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('mn').classList.toggle('open'))"><span></span><span></span><span></span></button>
 </div>
+</div>
+<div class="mobile-nav" id="mn">
+<a href="/">Accueil</a>
+<a href="/#publications">Articles &amp; Contributions</a>
+<a href="creaq.html">CREAQ</a>
+<a href="recherche.html">Recherche</a>
+<a href="lu-pour-vous.html">Lu pour Vous</a>
+<a href="ressources.html">Ressources</a>
+<a href="espace-inspecteurs.html">Inspecteurs</a>
+<a href="espace-rh-management.html">RH &amp; Management</a>
+<a href="partenariats.html">Partenariats</a>
+<a href="a-propos.html">À propos</a>
 </div>
 
 <header class="hero"><div class="container">
