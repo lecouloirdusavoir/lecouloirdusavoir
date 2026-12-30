@@ -1660,5 +1660,12 @@ reveals.forEach(function(el){observer.observe(el);});
 function envoyerMessage(){var prenom=document.querySelector('.finput[placeholder="Prénom"]').value;var email=document.querySelector('.finput[placeholder="votre@email.com"]').value;var sujet=document.querySelector('.finput[placeholder="Sujet de votre message"]').value;var msg=document.querySelector('.ftextarea').value;if(!prenom||!email||!msg){return;}var texte=encodeURIComponent('Bonjour, je vous écris depuis Le Couloir du Savoir.\n\nNom : '+prenom+'\nEmail : '+email+'\nSujet : '+sujet+'\n\n'+msg);window.open('https://wa.me/221763615562?text='+texte,'_blank');document.getElementById('form-ok').style.display='block';}
 </script>
 <script src="/chaine.js" defer></script>
+<script>
+document.querySelectorAll('.hero-droits a, .hero-ctas a[href="ressources.html"]').forEach(function(a){
+  a.addEventListener('click',function(){
+    if(typeof gtag==='function'){gtag('event','clic_accueil',{lien:a.getAttribute('href'),transport_type:'beacon'});}
+  });
+});
+</script>
 </body>
 </html>
