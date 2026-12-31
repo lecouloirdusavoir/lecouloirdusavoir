@@ -7,7 +7,10 @@
   document.addEventListener('click', function (e) {
     var lien = e.target.closest && e.target.closest('a[href="' + LIEN + '"]');
     if (lien && typeof window.gtag === 'function') {
-      window.gtag('event', 'clic_chaine_whatsapp', { page_article: window.location.pathname });
+      window.gtag('event', 'clic_chaine_whatsapp', {
+        page_article: window.location.pathname,
+        emplacement: lien.closest('#chaine-haut') ? 'haut' : (lien.closest('#chaine-whatsapp') ? 'bas' : 'page')
+      });
     }
   });
 
@@ -47,6 +50,37 @@
     else document.body.appendChild(bloc);
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', poser);
-  else poser();
+  // Ligne discrète après le deuxième paragraphe des articles (pas sur les pages de rubrique)
+  var SANS_LIGNE = ['', 'index.html', 'ressources.html', 'articles.html', 'recherche.html', 'lexique.html',
+    'espace-inspecteurs.html', 'espace-rh-management.html', 'lu-pour-vous.html', 'partenariats.html',
+    'a-propos.html', 'politique-confidentialite.html', 'mentions-legales.html', 'temoignages.html',
+    'guide-pedagogique-etape-1.html', 'guide-pedagogique-etape-2.html', 'guide-pedagogique-etape-3.html'];
+
+  function poserHaut() {
+    var page = window.location.pathname.split('/').pop();
+    if (SANS_LIGNE.indexOf(page) !== -1 || document.getElementById('chaine-haut')) return;
+    var zone = document.querySelector('main, article') || document.body;
+    var paras = Array.prototype.filter.call(zone.querySelectorAll('p'), function (p) {
+      return p.textContent.trim().length > 150 &&
+        !p.closest('header, nav, aside, footer, blockquote, figure, table, li, a, .hero, .auteur-info, .mot-editeur, .telecharger');
+    });
+    if (paras.length < 6) return;
+    var ligne = document.createElement('p');
+    ligne.id = 'chaine-haut';
+    ligne.style.cssText = 'font-family:"DM Sans",Arial,sans-serif;font-size:.92rem;line-height:1.5;text-align:left;text-indent:0;margin:1.2rem 0;padding:.6rem 0;border-top:1px solid #DDD6C5;border-bottom:1px solid #DDD6C5;color:#2A2A2A';
+    ligne.innerHTML = 'Deux articles chaque dimanche : <a target="_blank" rel="noopener" style="color:#0F4C3A;font-weight:600;text-decoration:underline">suivre la chaîne WhatsApp du Couloir du Savoir</a>';
+    ligne.querySelector('a').href = LIEN;
+    // Si le paragraphe est dans un encadré, sortir de l'encadré
+    var repere = paras[1];
+    for (var a = repere.parentElement; a && a !== zone; a = a.parentElement) {
+      if (a.textContent.length > 3000) break;
+      if (getComputedStyle(a).backgroundColor !== 'rgba(0, 0, 0, 0)') repere = a;
+    }
+    repere.insertAdjacentElement('afterend', ligne);
+  }
+
+  function lancer() { poser(); poserHaut(); }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', lancer);
+  else lancer();
 })();
