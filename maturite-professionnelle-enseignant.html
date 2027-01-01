@@ -12,435 +12,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
-
-  <style>
-    :root {
-      --navy: #0F4C3A;
-      --gold: #D4A017;
-      --gold-pale: rgba(212,160,23,0.08);
-      --cream: #FAF8F4;
-      --text: #1C1C2E;
-      --muted: #5A5A7A;
-      --border: #E2DAC8;
-      --white: #FFFFFF;
-      --rust: #8B2500;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Libre Baskerville', Georgia, serif;
-      font-size: 1.05rem;
-      line-height: 1.9;
-      color: var(--text);
-      background: var(--cream);
-    }
-
-    /* NAV */
-    header {
-      background: var(--navy);
-      padding: 1rem 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 2px 16px rgba(0,0,0,0.3);
-    }
-    .brand {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--white);
-      text-decoration: none;
-    }
-    .brand span { color: var(--gold); }
-    nav a {
-      font-size: 0.78rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: rgba(255,255,255,0.7);
-      text-decoration: none;
-      margin-left: 1.5rem;
-      transition: color 0.2s;
-    }
-    nav a:hover { color: var(--gold); }
-
-    /* HERO */
-    .hero {
-      background: var(--navy);
-      padding: 5rem 2rem 4rem;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .hero::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, transparent, var(--gold), transparent);
-    }
-    .hero::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(ellipse 50% 60% at 20% 50%, rgba(212,160,23,0.06) 0%, transparent 70%),
-        radial-gradient(ellipse 40% 50% at 80% 50%, rgba(15,76,58,0.4) 0%, transparent 70%);
-    }
-
-    .hero-tag {
-      display: inline-block;
-      border: 1px solid rgba(212,160,23,0.5);
-      color: var(--gold);
-      font-size: 0.68rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      padding: 0.3rem 1.2rem;
-      border-radius: 20px;
-      margin-bottom: 1.8rem;
-      position: relative;
-    }
-
-    .hero h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      font-weight: 700;
-      color: var(--white);
-      line-height: 1.2;
-      max-width: 760px;
-      margin: 0 auto 1.2rem;
-      position: relative;
-    }
-    .hero h1 em {
-      color: var(--gold);
-      font-style: italic;
-    }
-
-    .hero-sub {
-      font-size: 1rem;
-      color: rgba(255,255,255,0.6);
-      max-width: 560px;
-      margin: 0 auto 2rem;
-      position: relative;
-      font-style: italic;
-    }
-
-    .hero-meta {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 2rem;
-      font-size: 0.78rem;
-      color: rgba(255,255,255,0.4);
-      position: relative;
-      letter-spacing: 0.08em;
-    }
-    .hero-meta span::before {
-      content: '·';
-      margin-right: 0.5rem;
-      color: var(--gold);
-    }
-    .hero-meta span:first-child::before { content: ''; margin: 0; }
-
-    /* CORPS */
-    .article-wrap {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem 5rem;
-    }
-
-    /* CHAPEAU */
-    .chapeau {
-      font-size: 1.12rem;
-      color: var(--navy);
-      line-height: 1.8;
-      border-left: 4px solid var(--gold);
-      padding: 1.2rem 1.6rem;
-      background: var(--gold-pale);
-      border-radius: 0 6px 6px 0;
-      margin-bottom: 3.5rem;
-      font-style: italic;
-    }
-
-    /* SECTIONS */
-    .section { margin-bottom: 4rem; }
-
-    .section-head {
-      display: flex;
-      align-items: baseline;
-      gap: 1rem;
-      margin-bottom: 1.4rem;
-    }
-    .section-num {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 3.5rem;
-      font-weight: 700;
-      color: rgba(212,160,23,0.18);
-      line-height: 1;
-      flex-shrink: 0;
-    }
-    h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.65rem;
-      font-weight: 700;
-      color: var(--navy);
-      line-height: 1.25;
-      border-bottom: 2px solid var(--gold);
-      padding-bottom: 0.5rem;
-    }
-
-    p { margin-bottom: 1.1rem; }
-
-    /* PROFILS */
-    .profil {
-      margin: 1.8rem 0;
-      padding: 1.4rem 1.6rem;
-      background: var(--white);
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      border-left: 5px solid var(--navy);
-      transition: box-shadow 0.2s;
-    }
-    .profil:hover { box-shadow: 0 6px 24px rgba(15,76,58,0.08); }
-    .profil.gold { border-left-color: var(--gold); }
-    .profil.rust { border-left-color: #8B6914; }
-    .profil.muted { border-left-color: #9CA3AF; }
-
-    .profil-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--navy);
-      margin-bottom: 0.6rem;
-    }
-    .profil p { margin: 0 0 0.6rem; font-size: 0.97rem; }
-    .profil p:last-child { margin: 0; }
-
-    /* VOIX DIRECTE */
-    .voix {
-      background: var(--navy);
-      color: rgba(255,255,255,0.85);
-      padding: 1.4rem 1.8rem;
-      border-radius: 6px;
-      margin: 1.4rem 0;
-      font-style: italic;
-      font-size: 0.97rem;
-      line-height: 1.75;
-      position: relative;
-      overflow: hidden;
-    }
-    .voix::before {
-      content: '';
-      position: absolute;
-      left: 0; top: 0; bottom: 0;
-      width: 4px;
-      background: var(--gold);
-    }
-    .voix strong { color: var(--gold); font-style: normal; }
-
-    /* ADAGES */
-    .adage {
-      text-align: center;
-      margin: 2.5rem 0;
-      padding: 2rem;
-      background: linear-gradient(135deg, var(--navy) 0%, #004080 100%);
-      border-radius: 8px;
-      position: relative;
-      overflow: hidden;
-    }
-    .adage::before {
-      content: '\201C';
-      position: absolute;
-      top: -1rem; left: 1rem;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 8rem;
-      color: rgba(212,160,23,0.1);
-      line-height: 1;
-    }
-    .adage-wolof {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.5rem;
-      font-style: italic;
-      color: var(--gold);
-      margin-bottom: 0.6rem;
-      position: relative;
-    }
-    .adage-trad {
-      font-size: 0.88rem;
-      color: rgba(255,255,255,0.6);
-      letter-spacing: 0.05em;
-      position: relative;
-    }
-
-    /* EQUATION */
-    .equation {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 1rem;
-      margin: 2rem 0;
-      flex-wrap: wrap;
-    }
-    .eq-item {
-      background: var(--navy);
-      color: var(--white);
-      padding: 0.8rem 1.4rem;
-      border-radius: 4px;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.05rem;
-      text-align: center;
-    }
-    .eq-item span {
-      display: block;
-      font-size: 0.65rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 0.2rem;
-    }
-    .eq-op {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 2rem;
-      color: var(--gold);
-      font-weight: 700;
-    }
-    .eq-result {
-      background: var(--gold);
-      color: var(--navy);
-      font-weight: 700;
-    }
-    .eq-result span { color: var(--navy); }
-
-    /* CONCLUSION */
-    .conclusion {
-      background: linear-gradient(135deg, var(--navy) 0%, #002244 100%);
-      padding: 2.5rem 2rem;
-      border-radius: 10px;
-      margin: 3rem 0;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .conclusion::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, transparent, var(--gold), transparent);
-    }
-    .conclusion p {
-      color: rgba(255,255,255,0.82);
-      font-size: 1rem;
-      max-width: 580px;
-      margin: 0 auto 0.9rem;
-    }
-    .conclusion .slogan {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
-      color: var(--gold);
-      font-size: 1.25rem;
-    }
-
-    /* PARTAGE */
-    .share-wrap {
-      margin: 2.5rem 0;
-      padding: 1.4rem;
-      background: var(--white);
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      text-align: center;
-    }
-    .share-label {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      color: var(--muted);
-      margin-bottom: 1rem;
-    }
-    .share-btns { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
-    .sh {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      padding: 0.6rem 1.2rem;
-      border-radius: 4px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-decoration: none;
-      transition: opacity 0.2s, transform 0.2s;
-    }
-    .sh:hover { opacity: 0.88; transform: translateY(-1px); }
-    .sh.wa { background: #25D366; color: #fff; }
-    .sh.fb { background: #1877F2; color: #fff; }
-    .sh.li { background: #0A66C2; color: #fff; }
-
-    /* SIGNATURE */
-    .signature {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      padding: 1.4rem;
-      background: var(--white);
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      margin-top: 2rem;
-    }
-    .sig-av {
-      width: 50px; height: 50px;
-      background: var(--navy);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--gold);
-      flex-shrink: 0;
-    }
-    .sig-text strong { display: block; color: var(--navy); font-size: 0.95rem; }
-    .sig-text span { font-size: 0.8rem; color: var(--muted); }
-
-    /* A LIRE AUSSI */
-    .a-lire { margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--border); }
-    .a-lire h3 {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      color: var(--muted);
-      margin-bottom: 1.2rem;
-      font-family: 'Libre Baskerville', serif;
-      font-weight: 400;
-    }
-
-    /* FOOTER */
-    footer {
-      background: var(--navy);
-      color: rgba(255,255,255,0.5);
-      text-align: center;
-      padding: 2rem;
-      font-size: 0.8rem;
-      margin-top: 4rem;
-    }
-    footer a { color: var(--gold); text-decoration: none; }
-
-    /* RESPONSIVE */
-    @media (max-width: 600px) {
-      .hero { padding: 3.5rem 1.2rem 2.5rem; }
-      .article-wrap { padding: 2.5rem 1.2rem 3rem; }
-      nav { display: none; }
-      .equation { flex-direction: column; align-items: stretch; }
-      .eq-op { text-align: center; }
-    }
-  </style>
-<link rel="canonical" href="https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html">
+  <link rel="canonical" href="https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9SDJVY86L2"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -458,226 +30,816 @@ gtag('config', 'G-9SDJVY86L2');
 <meta name="twitter:title" content="Enseignant, es-tu mature ? La question que personne n'ose poser · Le Couloir du Savoir">
 <meta name="twitter:description" content="Enseignant, es-tu mature ? Ni le diplôme ni l'ancienneté ne répondent à cette question. Une équation fondamentale articulant motivation et maîtrise des habiletés, et son impact direct sur les élèves.">
 <meta name="twitter:image" content="https://lecouloirdusavoir.com/og-image.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Enseignant, es-tu mature ? La question que personne n'ose poser", "description": "Enseignant, es-tu mature ? Ni le diplôme ni l'ancienneté ne répondent à cette question. Une équation fondamentale articulant motivation et maîtrise des habiletés, et son impact direct sur les élèves.", "url": "https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html", "mainEntityOfPage": "https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html", "inLanguage": "fr", "image": "https://lecouloirdusavoir.com/og-image.jpg", "author": {"@type":"Person","@id":"https://lecouloirdusavoir.com/#mbm","name":"Mouhamadou Bamba Mbaye","alternateName":"MBM","jobTitle":"Inspecteur de l'Éducation et de la Formation","url":"https://lecouloirdusavoir.com/a-propos.html#mbm","sameAs":"https://orcid.org/0009-0008-4958-8673"}, "publisher": {"@type": "Organization", "@id": "https://lecouloirdusavoir.com/#organization", "name": "Le Couloir du Savoir", "url": "https://lecouloirdusavoir.com/", "logo": {"@type": "ImageObject", "url": "https://lecouloirdusavoir.com/logo-header.png"}}}</script>
-<style id="textes-justifies">p.chapeau,.section > p,.profil.rust > p,div.voix,.profil.muted > p,.profil > p,.profil.gold > p,#newsletter-box-cds > p{text-align:justify!important;hyphens:auto;-webkit-hyphens:auto}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Enseignant, es-tu mature ? La question que personne n'ose poser",
+ "description": "Enseignant, es-tu mature ? Ni le diplôme ni l'ancienneté ne répondent à cette question. Une équation fondamentale articulant motivation et maîtrise des habiletés, et son impact direct sur les élèves.",
+ "url": "https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html",
+ "mainEntityOfPage": "https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html",
+ "inLanguage": "fr",
+ "image": "https://lecouloirdusavoir.com/og-image.jpg",
+ "author": {
+  "@type": "Person",
+  "@id": "https://lecouloirdusavoir.com/#mbm",
+  "name": "Mouhamadou Bamba Mbaye",
+  "alternateName": "MBM",
+  "jobTitle": "Inspecteur de l'Éducation et de la Formation",
+  "url": "https://lecouloirdusavoir.com/a-propos.html#mbm",
+  "sameAs": "https://orcid.org/0009-0008-4958-8673"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "@id": "https://lecouloirdusavoir.com/#organization",
+  "name": "Le Couloir du Savoir",
+  "url": "https://lecouloirdusavoir.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://lecouloirdusavoir.com/logo-header.png"
+  }
+ },
+ "datePublished": "2026-04-10",
+ "dateModified": "2027-01-01"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&amp;family=Literata:ital,opsz,wght@0,18..144,400;0,18..144,500;0,18..144,600;1,18..144,400&amp;family=DM+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style id="propre">
+:root{
+      --navy: #0F4C3A;
+      --gold: #E0996B;
+      --gold-pale: rgba(224,153,107,0.08);
+      --cream: #FAF8F4;
+      --text: #0F4C3A;
+      --muted: #5A5A7A;
+      --border: #E2DAC8;
+      --white: #FFFFFF;
+      --rust: #8B2500;
+    }
+.section{ margin-bottom: 4rem; }
+.section-head{
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 1.4rem;
+    }
+.section-num{
+      font-family: 'Zilla Slab', serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: rgba(224,153,107,0.18);
+      line-height: 1;
+      flex-shrink: 0;
+    }
+.profil{
+      margin: 1.8rem 0;
+      padding: 1.4rem 1.6rem;
+      background: var(--white);
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--navy);
+      transition: box-shadow 0.2s;
+    }
+.profil:hover{ box-shadow: 0 6px 24px rgba(15,76,58,0.08); }
+.profil.gold{ border-left-color: var(--gold); }
+.profil.rust{ border-left-color: #A8461D; }
+.profil.muted{ border-left-color: #9CA3AF; }
+.profil-title{
+      font-family: 'Zilla Slab', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.6rem;
+    }
+.profil p{ margin: 0 0 0.6rem; font-size: 0.97rem; }
+.profil p:last-child{ margin: 0; }
+.voix{
+      background: var(--navy);
+      color: rgba(255,255,255,0.85);
+      padding: 1.4rem 1.8rem;
+      border-radius: 6px;
+      margin: 1.4rem 0;
+      font-style: italic;
+      font-size: 0.97rem;
+      line-height: 1.75;
+      position: relative;
+      overflow: hidden;
+    }
+.voix::before{
+      content: "";
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 4px;
+      background: var(--gold);
+    }
+.voix strong{ color: var(--gold); font-style: normal; }
+.adage{
+      text-align: center;
+      margin: 2.5rem 0;
+      padding: 2rem;
+      background: linear-gradient(135deg, var(--navy) 0%, #0F4C3A 100%);
+      border-radius: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+.adage::before{
+      content: "“";
+      position: absolute;
+      top: -1rem; left: 1rem;
+      font-family: 'Zilla Slab', serif;
+      font-size: 8rem;
+      color: rgba(224,153,107,0.1);
+      line-height: 1;
+    }
+.adage-wolof{
+      font-family: 'Zilla Slab', serif;
+      font-size: 1.5rem;
+      font-style: italic;
+      color: var(--gold);
+      margin-bottom: 0.6rem;
+      position: relative;
+    }
+.adage-trad{
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.6);
+      letter-spacing: 0.05em;
+      position: relative;
+    }
+.equation{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin: 2rem 0;
+      flex-wrap: wrap;
+    }
+.eq-item{
+      background: var(--navy);
+      color: var(--white);
+      padding: 0.8rem 1.4rem;
+      border-radius: 4px;
+      font-family: 'Zilla Slab', serif;
+      font-size: 1.05rem;
+      text-align: center;
+    }
+.eq-item span{
+      display: block;
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.2rem;
+    }
+.eq-op{
+      font-family: 'Zilla Slab', serif;
+      font-size: 2rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+.eq-result{
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+    }
+.eq-result span{ color: var(--navy); }
+.conclusion{
+      background: linear-gradient(135deg, var(--navy) 0%, #0F4C3A 100%);
+      padding: 2.5rem 2rem;
+      border-radius: 10px;
+      margin: 3rem 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+.conclusion::after{
+      content: "";
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+.conclusion p{
+      color: rgba(255,255,255,0.82);
+      font-size: 1rem;
+      max-width: 580px;
+      margin: 0 auto 0.9rem;
+    }
+.conclusion .slogan{
+      font-family: 'Zilla Slab', serif;
+      font-style: italic;
+      color: var(--gold);
+      font-size: 1.25rem;
+    }
+.share-wrap{
+      margin: 2.5rem 0;
+      padding: 1.4rem;
+      background: var(--white);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+.share-label{
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+.share-btns{ display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
+.sh{
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.6rem 1.2rem;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+.sh:hover{ opacity: 0.88; transform: translateY(-1px); }
+.sh.wa{ background: #25D366; color: #fff; }
+.sh.fb{ background: #1877F2; color: #fff; }
+.sh.li{ background: #0A66C2; color: #fff; }
+.sig-av{
+      width: 50px; height: 50px;
+      background: var(--navy);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Zilla Slab', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+.sig-text strong{ display: block; color: var(--navy); font-size: 0.95rem; }
+.sig-text span{ font-size: 0.8rem; color: var(--muted); }
+.a-lire{ margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--border); }
+.a-lire h3{
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+      font-family: 'Literata', serif;
+      font-weight: 400;
+    }
+@media (max-width: 600px) {.equation{ flex-direction: column; align-items: stretch; }
+.eq-op{ text-align: center; }}
+.section > p,.profil.rust > p,div.voix,.profil.muted > p,.profil > p,.profil.gold > p{text-align:justify!important;hyphens:auto;-webkit-hyphens:auto}
+</style>
+<style id="modele">
+
+:root{--sand:#F5EED8;--rust:#B85533;--sage:#4A7C6F;--plum:#6B3F6E;--white:#FFFFFF;--emerald:#0F4C3A;--teal:#0E6B7C;--gold:#E0996B;--laterite:#A8461D;--cream:#FDFAF3;--text:#2A2A2A;--muted:#6B7280;--navy:#0F4C3A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Literata',Georgia,serif;background:var(--cream);color:var(--text);line-height:1.85}
+.masthead{background:var(--emerald);padding:0.7rem 40px 0}
+.masthead-row1{display:flex;justify-content:space-between;font-family:'DM Sans',sans-serif;font-size:0.66rem;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.55);padding-bottom:0.6rem;border-bottom:1px solid rgba(224,153,107,0.2)}
+.masthead-row2{display:flex;align-items:baseline;justify-content:space-between;padding:0.85rem 0 0.8rem;flex-wrap:wrap;gap:0.6rem}
+.nav-brand{font-family:'Zilla Slab',serif;font-size:1.05rem;font-weight:700;color:var(--gold);text-decoration:none}
+.nav-brand span{color:#fff;font-weight:400;font-style:italic}
+.nav-links{display:flex;align-items:center;gap:17px;list-style:none;flex-wrap:wrap}
+.nav-links a{font-family:'DM Sans',sans-serif;font-size:0.67rem;font-weight:500;color:rgba(255,255,255,0.72);text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+button.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+.nav-toggle span{width:22px;height:2px;background:var(--gold);border-radius:2px}
+.mobile-nav{display:none;background:rgba(15,76,58,0.98);padding:24px 24px 32px;flex-direction:column;gap:4px}
+.mobile-nav.open{display:flex}
+.mobile-nav a{font-family:'DM Sans',sans-serif;font-size:0.9rem;color:rgba(255,255,255,0.75);text-decoration:none;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.06)}
+.container{max-width:1100px;margin:0 auto;padding:0 40px}
+
+.hero{background:var(--emerald);padding:56px 0 52px;border-bottom:2px solid rgba(224,153,107,0.3);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:400px;height:400px;background:radial-gradient(circle,rgba(224,153,107,0.12) 0%,transparent 70%);pointer-events:none}
+.hero-inner{max-width:820px;position:relative;z-index:2}
+.eyebrow{font-family:'DM Sans',sans-serif;font-size:0.7rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.eyebrow ol{list-style:none;display:flex;flex-wrap:wrap;gap:0 8px}
+.eyebrow li+li::before{content:'·';margin-right:8px}
+.eyebrow a{color:var(--gold);text-decoration:none}
+.eyebrow a:hover{text-decoration:underline}
+.hero h1{font-family:'Zilla Slab',serif;font-size:2.3rem;font-weight:900;color:#fff;margin-bottom:18px;line-height:1.2}
+.hero h1 em{color:var(--gold);font-style:italic}
+.art-meta{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.art-meta-item{font-family:'DM Sans',sans-serif;font-size:0.74rem;color:rgba(255,255,255,0.6)}
+.art-meta-item strong{color:rgba(255,255,255,0.88)}
+
+.art-body{max-width:800px;margin:0 auto;padding:56px 24px 88px}
+.chapeau{font-size:1.1rem;color:var(--navy);line-height:1.8;border-left:3px solid var(--gold);padding-left:22px;margin-bottom:44px;font-style:italic;text-align:justify}
+.art-body h2{font-family:'Zilla Slab',serif;font-size:1.6rem;font-weight:700;color:var(--navy);margin:54px 0 18px;line-height:1.3}
+.art-body h3{font-family:'DM Sans',sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--laterite);margin:32px 0 12px}
+.art-body p{margin-bottom:22px;font-size:1rem;text-align:justify}
+.art-body a{color:var(--teal)}
+.art-body ul.liste{margin:0 0 22px 22px}.art-body ul.liste li{margin-bottom:10px;line-height:1.75;text-align:justify}
+.note-source{font-family:'DM Sans',sans-serif;font-size:0.8rem !important;color:var(--muted);margin-top:-14px;text-align:left !important}
+
+.sommaire,.reglementaire,.lire-aussi,.faq-item{background:#fff;border:1px solid rgba(15,76,58,0.1);border-top:3px solid var(--laterite);border-radius:6px}
+.sommaire{padding:22px 26px;margin:0 0 40px}
+.som-label,.reg-label,.evo-label,.def-label,.biblio-label,.lire-label{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;margin-bottom:12px}
+.som-label,.lire-label,.biblio-label,.def-label{color:var(--gold)}
+.reg-label,.evo-label{color:var(--laterite)}
+.sommaire ol{padding-left:20px;columns:2;column-gap:32px}
+.sommaire li{font-family:'DM Sans',sans-serif;font-size:0.84rem;line-height:1.55;margin-bottom:6px;break-inside:avoid}
+.sommaire a{color:var(--navy);text-decoration:none}
+.sommaire a:hover{color:var(--laterite)}
+
+.definition-box{background:var(--emerald);border-radius:8px;padding:28px 32px;margin:34px 0;border-bottom:2px solid rgba(224,153,107,0.3)}
+.definition-box p{color:rgba(255,255,255,0.88);margin-bottom:0}
+.definition-box p.def-label{color:var(--gold);margin-bottom:12px}
+.definition-box strong{color:var(--gold)}
+.reglementaire{padding:22px 26px;margin:32px 0}
+.reglementaire p{font-size:0.95rem;margin-bottom:0}
+.evolution-box{background:rgba(224,153,107,0.09);border-left:3px solid var(--gold);border-radius:4px;padding:22px 26px;margin:32px 0}
+.evolution-box p{font-size:0.95rem;margin-bottom:0}
+.evolution-box p.evo-label{margin-bottom:10px}
+
+/* Schéma de la triade */
+.schema{background:#fff;border:1px solid rgba(15,76,58,0.1);border-radius:8px;padding:20px 12px 14px;margin:34px 0}
+.schema svg{display:block;width:100%;height:auto;max-width:640px;margin:0 auto}
+.schema figcaption{font-family:'DM Sans',sans-serif;font-size:0.78rem;color:var(--muted);text-align:center;margin-top:8px;padding:0 16px}
+.sv-t{font-family:"Zilla Slab",serif;font-weight:700;font-size:16px}
+.sv-s{font-family:"DM Sans",sans-serif;font-size:12px;fill:#5b6470}
+.sv-c{font-family:"DM Sans",sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;fill:#A8461D}
+
+/* Tableaux */
+.table-wrap{overflow-x:auto;margin:30px 0}
+.miroir-table{width:100%;border-collapse:collapse;font-size:0.9rem;background:#fff}
+.miroir-table th{font-family:'DM Sans',sans-serif;font-size:0.66rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:12px 16px;text-align:left;background:var(--emerald);color:#fff}
+.miroir-table th.th-lat{background:var(--laterite)}
+.miroir-table td{padding:13px 16px;border-bottom:1px solid rgba(15,76,58,0.1);vertical-align:top;line-height:1.6}
+.miroir-table td.td-lat{background:rgba(168,70,29,0.04)}
+.miroir-table tr:last-child td{border-bottom:none}
+
+/* Trio */
+.trio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:32px 0}
+.trio-card{background:#fff;border:1px solid rgba(15,76,58,0.1);border-top:3px solid var(--emerald);border-radius:6px;padding:20px 22px}
+.trio-card.p2{border-top-color:var(--teal)}
+.trio-card.p3{border-top-color:var(--laterite)}
+.trio-card h3{font-family:'Zilla Slab',serif !important;font-size:1.2rem !important;text-transform:none !important;letter-spacing:0 !important;color:var(--navy) !important;margin:0 0 10px !important}
+.trio-card p{font-size:0.88rem !important;line-height:1.6 !important;margin-bottom:8px !important;text-align:left !important}
+.trio-card p.trio-tag{font-family:'DM Sans',sans-serif;font-size:0.68rem !important;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px !important}
+
+.faq-block{margin:40px 0}
+.faq-item{border-top-color:transparent;padding:20px 24px;margin-bottom:12px}
+.faq-item:hover{border-top-color:var(--laterite)}
+.faq-q{font-family:'Zilla Slab',serif;font-size:1.05rem;font-weight:600;color:var(--navy);margin-bottom:8px !important;text-align:left !important}
+.faq-a{font-size:0.93rem !important;margin-bottom:0 !important}
+
+.biblio{background:rgba(15,76,58,0.03);border:1px solid rgba(15,76,58,0.1);border-radius:6px;padding:22px 26px;margin:36px 0}
+.biblio p{font-size:0.86rem;line-height:1.7;color:var(--muted);margin-bottom:10px;text-align:left}
+.biblio p:last-child{margin-bottom:0}
+.lire-aussi{padding:22px 26px;margin:40px 0;border-top-color:var(--gold)}
+.lire-aussi ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.lire-aussi ul li a{font-family:'DM Sans',sans-serif;font-size:0.88rem;color:var(--navy);text-decoration:none;font-weight:500}
+.lire-aussi ul li a:hover{color:var(--laterite)}
+
+.conclusion{background:var(--emerald);border-radius:8px;padding:36px 40px;margin-top:52px;border-bottom:2px solid rgba(224,153,107,0.3)}
+.art-body .conclusion h2{color:var(--gold);font-size:1.35rem;margin:0 0 16px}
+.conclusion p{color:rgba(255,255,255,0.8);margin-bottom:18px}
+.conclusion p:last-child{margin-bottom:0}
+
+.share-block{margin-top:44px;padding-top:28px;border-top:1px solid rgba(15,76,58,0.1);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.share-label{font-family:'DM Sans',sans-serif;font-size:0.68rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted)}
+.sh-btn{font-family:'DM Sans',sans-serif;font-size:0.78rem;font-weight:600;padding:9px 18px;border-radius:4px;text-decoration:none;color:#fff}
+.art-body .sh-btn{color:#fff}
+
+footer{background:var(--emerald);padding:56px 0 28px}
+.footer-inner{max-width:1180px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:60px;margin-bottom:40px}
+.fbrand{font-family:'Zilla Slab',serif;font-size:1.1rem;font-weight:700;color:var(--gold);margin-bottom:12px}
+.fhead{font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.fdesc{font-size:0.85rem;color:rgba(255,255,255,0.45);line-height:1.7;margin-bottom:16px}
+.flinks{list-style:none}.flinks li{margin-bottom:8px}
+.flinks a{font-size:0.85rem;color:rgba(255,255,255,0.45);text-decoration:none}.flinks a:hover{color:var(--gold)}
+.footer-bottom{max-width:1180px;margin:0 auto;padding:24px 40px 0;border-top:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-bottom span{font-family:'DM Sans',sans-serif;font-size:0.72rem;color:rgba(255,255,255,0.3)}
+
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media(max-width:900px){
+  .masthead{padding:0.7rem 20px 0}.nav-links{display:none}button.nav-toggle{display:flex}
+  .container{padding:0 20px}.hero h1{font-size:1.75rem}
+  .art-body{padding:44px 20px 64px}.conclusion{padding:28px 24px}
+  .footer-inner{grid-template-columns:1fr;gap:28px;padding:0 20px}.footer-bottom{padding:24px 20px 0}
+  .miroir-table{font-size:0.8rem}.miroir-table th,.miroir-table td{padding:9px 10px}
+}
+@media(max-width:820px){.trio-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.sommaire ol{columns:1}.masthead-row1 span:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--emerald);padding:8px 14px;font-family:"DM Sans",sans-serif;font-size:.8rem;z-index:10}.skip:focus{left:8px;top:8px}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tag{font-family:'DM Sans',sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgba(224,153,107,.14);color:var(--gold);border:1px solid rgba(224,153,107,.35);padding:4px 12px;border-radius:2px}
+.hero-sub{font-family:'DM Sans',sans-serif;font-size:1.02rem;color:rgba(255,255,255,.78);margin:-4px 0 18px;max-width:760px;line-height:1.6}
+.art-body h2 .section-num{color:var(--gold);margin-right:.35em}
+.art-body hr.section-divider{border:0;border-top:1px solid rgba(15,76,58,.15);margin:48px 0 0}
+.art-body strong{color:var(--navy)}
+.art-body blockquote{border-left:3px solid var(--gold);background:rgba(224,153,107,.07);padding:18px 24px;margin:30px 0;border-radius:0 4px 4px 0;font-style:italic}
+.art-body blockquote p{margin-bottom:10px}
+.art-body blockquote cite{display:block;font-family:'DM Sans',sans-serif;font-style:normal;font-size:.8rem;color:var(--muted)}
+.art-body .exergue{font-family:'Zilla Slab',serif;font-size:1.3rem;line-height:1.5;color:var(--navy);border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);padding:22px 8px;margin:36px 0;text-align:center;font-style:italic}
+/* encadrés historiques, harmonisés */
+.encadre,.encadre-vert,.encadre-navy,.encadre-ref,.encadre-protocole,.encadre-alerte,.resonances,.chapeau-redaction,.a-lire-aussi{background:#fff;border:1px solid rgba(15,76,58,.1);border-left:4px solid var(--gold);border-radius:6px;padding:22px 26px;margin:30px 0}
+.encadre-vert{border-left-color:var(--emerald);background:rgba(15,76,58,.04)}
+.encadre-navy{background:var(--emerald);border-color:var(--emerald);border-left-color:var(--gold)}
+.encadre-navy p{color:rgba(255,255,255,.88)}
+.encadre-navy .encadre-titre{color:var(--gold)}
+.encadre-ref{border-left-color:var(--teal);background:rgba(14,107,124,.04)}
+.encadre-ref p{font-style:italic}
+.encadre-protocole{border-left-color:var(--teal)}
+.encadre-alerte{border-left-color:var(--laterite);background:rgba(168,70,29,.04)}
+.resonances{border-left-color:var(--teal);background:rgba(14,107,124,.05)}
+.chapeau-redaction{border-left-color:var(--gold);background:rgba(224,153,107,.09)}
+.encadre-titre,.proto-titre,.alerte-titre,.ref-source,.label,.res-label,.concl-titre{display:block;font-family:'DM Sans',sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--laterite);margin-bottom:10px}
+.proto-titre{color:var(--teal)}
+.ref-source{color:var(--muted);font-style:normal;letter-spacing:.06em;text-transform:none;font-size:.78rem;margin:8px 0 0}
+.art-body :is(.encadre,.encadre-vert,.encadre-navy,.encadre-ref,.encadre-protocole,.encadre-alerte,.resonances,.chapeau-redaction,.a-lire-aussi) p:last-child{margin-bottom:0}
+.art-body :is(.encadre,.encadre-vert,.encadre-navy,.encadre-ref,.encadre-protocole,.encadre-alerte,.resonances,.chapeau-redaction) p{font-size:.95rem;margin-bottom:12px}
+.resonances ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.resonances ul a{font-family:'DM Sans',sans-serif;font-size:.9rem;font-weight:500;text-decoration:none}
+.a-lire-aussi{border-left-color:var(--gold)}
+.a-lire-aussi a.lien-interne{font-family:'DM Sans',sans-serif;font-weight:600;color:var(--navy);text-decoration:none}
+.a-lire-aussi a.lien-interne:hover{color:var(--laterite)}
+.art-body .a-lire-aussi .description-lien{font-size:.88rem;color:var(--muted);margin:6px 0 0;text-align:left}
+.chiffre-cle{display:flex;gap:22px;align-items:center;background:#fff;border:1px solid rgba(15,76,58,.1);border-top:3px solid var(--laterite);border-radius:6px;padding:20px 26px;margin:28px 0}
+.chiffre-valeur{font-family:'Zilla Slab',serif;font-weight:900;font-size:2.6rem;line-height:1;color:var(--laterite);flex:0 0 auto}
+.chiffre-desc{font-family:'DM Sans',sans-serif;font-size:.9rem;line-height:1.6}
+.prealables-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+.prealable-bloc{background:#fff;border:1px solid rgba(15,76,58,.1);border-top:3px solid var(--emerald);border-radius:6px;padding:18px 20px}
+.prealable-bloc:nth-child(2){border-top-color:var(--teal)}.prealable-bloc:nth-child(3){border-top-color:var(--laterite)}
+.prealable-titre{font-family:'DM Sans',sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);margin-bottom:10px}
+.prealable-bloc ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.prealable-bloc li{font-family:'DM Sans',sans-serif;font-size:.84rem;line-height:1.55;padding-left:14px;position:relative}
+.prealable-bloc li::before{content:'';position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.tableau-wrap{overflow-x:auto;margin:30px 0}
+.tableau-wrap table{width:100%;border-collapse:collapse;font-size:.9rem;background:#fff}
+.tableau-wrap caption{font-family:'DM Sans',sans-serif;font-size:.8rem;color:var(--muted);text-align:left;padding:0 0 8px}
+.tableau-wrap th{font-family:'DM Sans',sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;text-align:left;background:var(--emerald);color:#fff}
+.tableau-wrap td{padding:13px 16px;border-bottom:1px solid rgba(15,76,58,.1);vertical-align:top;line-height:1.6}
+.tableau-wrap tr:last-child td{border-bottom:none}
+.articles-lies{margin-top:48px}
+.articles-lies h2{margin-top:0}
+.grille-articles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.carte-article{display:block;background:#fff;border:1px solid rgba(15,76,58,.1);border-top:3px solid var(--laterite);border-radius:6px;padding:14px 18px;text-decoration:none}
+.carte-article:hover{border-top-color:var(--gold)}
+.art-body .carte-article p{margin:0 0 4px;text-align:left;line-height:1.45}
+.carte-article .cat{font-family:'DM Sans',sans-serif;font-size:.62rem !important;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.carte-article .titre{font-family:'Zilla Slab',serif;font-size:1.02rem !important;font-weight:600;color:var(--navy)}
+.article-tags{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 8px}
+.article-tags a{font-family:'DM Sans',sans-serif;font-size:.74rem;font-weight:600;text-decoration:none;color:var(--navy);background:rgba(15,76,58,.06);border:1px solid rgba(15,76,58,.12);padding:5px 12px;border-radius:2px}
+.article-tags a:hover{color:var(--laterite)}
+.signature{display:flex;align-items:center;gap:16px;margin:44px 0 0;padding-top:24px;border-top:1px solid rgba(15,76,58,.12);font-style:normal}
+.signature .sig-avatar{width:46px;height:46px;border-radius:50%;background:var(--emerald);color:var(--gold);font-family:'Zilla Slab',serif;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.signature .sig-bar{width:4px;align-self:stretch;background:var(--gold);border-radius:2px;flex:0 0 auto}
+.signature strong{display:block;font-family:'Zilla Slab',serif;font-size:1.05rem;color:var(--navy)}
+.signature span,.signature a{font-family:'DM Sans',sans-serif;font-size:.82rem;color:var(--muted)}
+.author-bio{background:rgba(15,76,58,.03);border:1px solid rgba(15,76,58,.1);border-radius:6px;padding:22px 26px;margin:36px 0 0}
+.author-bio .bio-label{font-family:'DM Sans',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.art-body .author-bio p{font-size:.92rem;text-align:left;margin-bottom:10px}
+.art-body .author-bio p:last-child{margin-bottom:0}
+.art-body .conclusion h2,.art-body .conclusion .concl-titre{font-family:'Zilla Slab',serif;font-size:1.35rem;color:var(--gold);margin:0 0 16px;text-transform:none;letter-spacing:0}
+.art-body .conclusion p{color:rgba(255,255,255,.82)}
+.share-block{margin-top:40px}
+@media(max-width:820px){.prealables-grid,.grille-articles{grid-template-columns:1fr}.chiffre-cle{flex-direction:column;align-items:flex-start;gap:10px}}
+
+/* Composants des articles alignés sur le gabarit */
+.hero-sub{font-family:'DM Sans',sans-serif;font-size:.92rem;color:rgba(255,255,255,.72);margin:-6px 0 18px}
+.note-red{background:#fff;border:1px solid rgba(15,76,58,.1);border-top:3px solid var(--gold);border-radius:6px;padding:22px 26px;margin:0 0 40px}
+.note-red .note-label{font-family:'DM Sans',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--laterite);margin-bottom:12px;text-align:left}
+.art-body .note-red p{font-size:.95rem;margin-bottom:12px}
+.art-body .note-red p:last-child{margin-bottom:0}
+.contrib-label{font-family:'DM Sans',sans-serif;font-size:.65rem !important;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 18px !important;text-align:left !important}
+.article-tags span{font-family:'DM Sans',sans-serif;font-size:.74rem;font-weight:600;color:var(--navy);background:rgba(15,76,58,.06);border:1px solid rgba(15,76,58,.12);padding:5px 12px;border-radius:2px}
+.causes-bloc{margin:36px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cause-item{background:#fff;border:1px solid rgba(15,76,58,.1);border-top:3px solid var(--teal);border-radius:6px;padding:18px 20px}
+.cause-item strong{font-family:'Zilla Slab',serif;font-size:1.05rem;font-weight:600;color:var(--navy);display:block;margin-bottom:6px;line-height:1.3}
+.art-body .cause-item p{font-size:.9rem;line-height:1.7;margin-bottom:0}
+.data-strip{background:var(--emerald);border-radius:8px;padding:30px;margin:40px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:24px;border-bottom:2px solid rgba(224,153,107,.3)}
+.data-item{text-align:center}
+.data-val{font-family:'Zilla Slab',serif;font-size:2rem;font-weight:700;color:var(--gold);display:block}
+.data-label{font-family:'DM Sans',sans-serif;font-size:.72rem;color:rgba(255,255,255,.62);line-height:1.45;display:block;margin-top:6px}
+.tension-box{display:grid;grid-template-columns:1fr 1fr;margin:36px 0;background:#fff;border:1px solid rgba(15,76,58,.12);border-radius:6px;overflow:hidden}
+.tension-col{padding:24px 26px}
+.tension-col:first-child{border-top:3px solid var(--laterite);border-right:1px solid rgba(15,76,58,.1)}
+.tension-col:last-child{border-top:3px solid var(--teal)}
+.art-body .tension-label{font-family:'DM Sans',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px;text-align:left}
+.tension-col:first-child .tension-label{color:var(--laterite)}
+.tension-col:last-child .tension-label{color:var(--teal)}
+.tension-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.tension-col li{font-family:'DM Sans',sans-serif;font-size:.88rem;line-height:1.5;padding-left:16px;position:relative}
+.tension-col li::before{content:'';position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.45}
+.leviers-liste{margin:32px 0}
+.levier{display:grid;grid-template-columns:44px 1fr;gap:18px;margin-bottom:26px;align-items:start}
+.levier-num{font-family:'Zilla Slab',serif;font-size:1.7rem;font-weight:700;color:var(--laterite);line-height:1;padding-top:2px}
+.levier-content strong{font-family:'Zilla Slab',serif;font-size:1.1rem;font-weight:600;color:var(--navy);display:block;margin-bottom:6px}
+.art-body .levier-content p{font-size:.96rem;margin-bottom:0}
+.alerte{background:rgba(168,70,29,.05);border-left:4px solid var(--laterite);border-radius:6px;padding:20px 24px;margin:32px 0}
+.art-body .alerte p{font-size:.95rem;margin-bottom:0}
+.alerte strong{color:var(--laterite)}
+.voix-card{background:#fff;border:1px solid rgba(15,76,58,.1);border-left:4px solid var(--teal);border-radius:6px;padding:22px 26px;margin:30px 0}
+.voix-card.stiv{border-left-color:var(--laterite)}
+.art-body .voix-label{font-family:'DM Sans',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;text-align:left}
+.voix-card.stiv .voix-label{color:var(--laterite)}
+.art-body .voix-card p:last-child{margin-bottom:0}
+.miroir{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:32px 0}
+.miroir-col{background:#fff;border:1px solid rgba(15,76,58,.1);border-top:3px solid var(--teal);border-radius:6px;padding:20px 22px}
+.miroir-col+.miroir-col{border-top-color:var(--laterite)}
+.art-body .miroir-label{font-family:'Zilla Slab',serif;font-size:1.1rem;font-weight:600;color:var(--navy);margin-bottom:8px;text-align:left}
+.art-body .miroir-col p{font-size:.92rem;line-height:1.65;margin-bottom:0}
+.art-body .miroir-col p.miroir-label{margin-bottom:8px}
+.sources-block{background:rgba(15,76,58,.03);border:1px solid rgba(15,76,58,.1);border-radius:6px;padding:22px 26px;margin:36px 0}
+.art-body .src-label{font-family:'DM Sans',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;text-align:left}
+.sources-block ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.sources-block a{font-family:'Zilla Slab',serif;font-size:1rem;font-weight:600;color:var(--navy);text-decoration:none;display:block}
+.sources-block a:hover{color:var(--laterite)}
+.sources-block span{font-family:'DM Sans',sans-serif;font-size:.8rem;color:var(--muted)}
+.sn{font-family:'DM Sans',sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--laterite);margin:54px 0 6px}
+.art-body .sn+h2{margin-top:0}
+.art-body ul.lp{list-style:none;margin:24px 0;display:flex;flex-direction:column;gap:14px}
+.art-body ul.lp li{background:#fff;border:1px solid rgba(15,76,58,.1);border-left:3px solid var(--teal);border-radius:6px;padding:16px 20px;line-height:1.75;text-align:justify}
+.art-body ul.lp li strong{display:block;font-family:'Zilla Slab',serif;font-size:1.05rem;font-weight:600;color:var(--navy);margin-bottom:4px;text-align:left}
+.definition-box p+p{margin-top:14px}
+.art-body .definition-box strong,.art-body .conclusion strong{color:var(--gold)}
+.signature-wrap{display:flex;align-items:center;gap:16px}
+.retour{font-family:'DM Sans',sans-serif;font-size:.85rem;margin-top:28px}
+.retour a{color:var(--teal);text-decoration:none}
+@media(max-width:700px){.causes-bloc,.tension-box,.miroir{grid-template-columns:1fr}.tension-col:first-child{border-right:none}}
+
+/* Composants complémentaires (gabarit ressources) */
+.art-body h4{font-family:'Zilla Slab',serif;font-size:1.08rem;font-weight:600;color:var(--navy);margin:0 0 8px}
+.art-body table{width:100%}
+.art-body ul:not([class]),.art-body ol:not([class]){margin:0 0 22px 22px}
+.art-body ul:not([class]) li,.art-body ol:not([class]) li{margin-bottom:8px;line-height:1.75;text-align:justify}
+.encadre .encadre-titre+p,.encadre .encadre-titre+ul{margin-top:0}
+.art-body .encadre ul{margin:0 0 0 20px}
+.art-body .encadre li{margin-bottom:8px;font-size:.95rem;line-height:1.7;text-align:justify}
+.art-body .definition-box ul{margin:10px 0 0 20px;color:rgba(255,255,255,.85)}
+.art-body .definition-box li{margin-bottom:6px;text-align:justify}
+.art-body .definition-box p+p{margin-top:12px}
+.stat-box{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;align-items:center;background:var(--emerald);border-radius:8px;padding:26px 30px;margin:36px 0;border-bottom:2px solid rgba(224,153,107,.3)}
+.stat-box .nb{font-family:'Zilla Slab',serif;font-size:2.4rem;font-weight:700;color:var(--gold);line-height:1;grid-row:span 2}
+.art-body .stat-box .nb-label{font-size:.95rem;color:rgba(255,255,255,.88);line-height:1.6;text-align:justify}
+.art-body .stat-box .nb-source{font-family:'DM Sans',sans-serif;font-size:.74rem;color:rgba(255,255,255,.55);line-height:1.5}
+.ref{font-family:'DM Sans',sans-serif;font-size:.8rem;color:var(--muted);border-left:2px solid var(--gold);padding:4px 0 4px 14px;margin:-8px 0 26px;line-height:1.55}
+.ref strong{font-weight:500;color:var(--muted)}
+.art-body blockquote p{margin-bottom:8px}
+.art-body blockquote p:last-child{margin-bottom:0}
+.pilier-grid,.modele-grid,.principes-grid,.roles-grid,.signal-bloc,.dimensions-grille,.terrains-grille,.resultats,.concept-grid{display:grid;gap:12px;margin:30px 0}
+.pilier-grid,.modele-grid,.roles-grid,.terrains-grille,.resultats{grid-template-columns:repeat(3,1fr)}
+.principes-grid,.signal-bloc{grid-template-columns:1fr 1fr}
+.dimensions-grille{grid-template-columns:repeat(2,1fr)}
+.carte{background:#fff;border:1px solid rgba(15,76,58,.1);border-top:3px solid var(--teal);border-radius:6px;padding:20px 22px}
+.carte:nth-child(3n+2){border-top-color:var(--laterite)}
+.carte:nth-child(3n){border-top-color:var(--gold)}
+.art-body .carte-num{font-family:'Zilla Slab',serif;font-size:1.4rem;font-weight:700;color:var(--laterite);line-height:1;margin-bottom:8px}
+.art-body .carte-titre{font-family:'Zilla Slab',serif;font-size:1.08rem;font-weight:600;color:var(--navy);margin-bottom:6px;line-height:1.3}
+.art-body .carte-sous{font-family:'DM Sans',sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--laterite);margin-bottom:6px}
+.art-body .carte p:not([class]),.carte-desc{font-size:.9rem;line-height:1.65;margin-bottom:6px;text-align:left}
+.art-body .carte p:last-child{margin-bottom:0}
+.art-body .carte-action{font-family:'DM Sans',sans-serif;font-size:.82rem !important;font-weight:600;color:var(--teal)}
+.chiffres-terrain{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0}
+.chiffre-terrain{background:var(--emerald);border-radius:8px;padding:22px 20px;text-align:center;border-bottom:2px solid rgba(224,153,107,.3)}
+.chiffre-terrain .lieu{font-family:'DM Sans',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.chiffre-terrain .chiffre{font-family:'Zilla Slab',serif;font-size:1.8rem;font-weight:700;color:#fff;margin-bottom:6px;line-height:1.1}
+.chiffre-terrain .detail{font-family:'DM Sans',sans-serif;font-size:.76rem;color:rgba(255,255,255,.62);line-height:1.5}
+.repere-chiffre{display:flex;align-items:center;gap:20px;background:rgba(224,153,107,.09);border-left:3px solid var(--gold);border-radius:4px;padding:18px 22px;margin:24px 0}
+.repere-chiffre .val{font-family:'Zilla Slab',serif;font-size:1.6rem;font-weight:700;color:var(--laterite);white-space:nowrap}
+.repere-chiffre .txt{font-size:.92rem;line-height:1.6}
+.geste{background:#fff;border:1px solid rgba(15,76,58,.1);border-left:3px solid var(--teal);border-radius:6px;padding:18px 22px;margin:14px 0;line-height:1.75;text-align:justify}
+.geste strong{display:block;font-family:'Zilla Slab',serif;font-size:1.05rem;font-weight:600;color:var(--navy);margin-bottom:4px;text-align:left}
+.formule{font-family:'Zilla Slab',serif;font-size:1.15rem;line-height:1.7;color:var(--navy);text-align:center;background:rgba(224,153,107,.09);border-radius:6px;padding:24px;margin:30px 0}
+.formule span{color:var(--laterite)}
+.badge{font-family:'DM Sans',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:2px;color:#fff;background:var(--teal)}
+.badge-conatif{background:var(--laterite)}
+.rituel-card{background:#fff;border:1px solid rgba(15,76,58,.1);border-top:3px solid var(--teal);border-radius:6px;padding:22px 26px;margin:26px 0}
+.art-body .rituel-titre{font-family:'Zilla Slab',serif;font-size:1.2rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+.art-body .rituel-tag{display:block;font-family:'DM Sans',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--laterite);margin-bottom:12px}
+.art-body .rituel-desc{font-size:.95rem;line-height:1.75;margin-bottom:12px;text-align:justify}
+.art-body .rituel-analyse{font-size:.93rem;line-height:1.75;background:rgba(15,76,58,.04);border-left:3px solid var(--gold);padding:14px 18px;border-radius:0 4px 4px 0;text-align:justify}
+.schema-wrap{background:#fff;border:1px solid rgba(15,76,58,.1);border-radius:8px;padding:20px 14px 14px;margin:30px 0}
+.schema-wrap svg{display:block;width:100%;height:auto;max-width:680px;margin:0 auto}
+.art-body .schema-caption{font-family:'DM Sans',sans-serif;font-size:.78rem;color:var(--muted);text-align:center;margin:10px 0 0}
+.declaration{background:rgba(15,76,58,.03);border:1px solid rgba(15,76,58,.1);border-radius:6px;padding:20px 24px;margin:36px 0}
+.art-body .declaration p{font-size:.9rem;margin-bottom:10px}
+.art-body .declaration p:last-child{margin-bottom:0}
+.biblio .biblio-label{display:block}
+.art-body .biblio p{text-align:left}
+.retour{font-family:'DM Sans',sans-serif;font-size:.85rem;margin-top:28px}
+.retour a{color:var(--teal);text-decoration:none}
+@media(max-width:820px){.pilier-grid,.modele-grid,.roles-grid,.terrains-grille,.resultats,.chiffres-terrain,.principes-grid,.signal-bloc,.dimensions-grille{grid-template-columns:1fr}.stat-box{grid-template-columns:1fr}.stat-box .nb{grid-row:auto}.repere-chiffre{flex-direction:column;align-items:flex-start}}
+
+.art-body h2:first-child{margin-top:0}
+.art-body>:is(ul,ol),.art-body :is(div,section)>:is(ul,ol):not([class]){margin:0 0 22px 22px}.art-body li{margin-bottom:8px}
+.art-body img{max-width:100%;height:auto}
+.hero .tagrow{margin-top:2px}.hero .hero-sub a{color:var(--gold)}.hero .hero-sub strong{color:#fff}
+.art-body .paternite{text-align:left}.art-body h3.faq-q{font-family:'Zilla Slab',serif;font-size:1.08rem;font-weight:700;letter-spacing:0;text-transform:none;color:var(--navy);margin:0 0 8px}
+.reveal{opacity:1!important;transform:none!important}
+@media(max-width:700px){.art-body table{display:block;max-width:100%;overflow-x:auto}.art-body :is(div,section,figure,pre){max-width:100%}.art-body{overflow-wrap:break-word}}
+@media(max-width:620px){.hero h1{overflow-wrap:break-word}}
+</style>
+<style id="lisibilite">main.art-body .equation .eq-op,main.art-body .section-head .section-num{color:#A8461D!important}main.art-body .voix strong{color:#fff!important}</style>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Accueil",
+   "item": "https://lecouloirdusavoir.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Articles & Contributions",
+   "item": "https://lecouloirdusavoir.com/#publications"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Enseignant, es-tu mature",
+   "item": "https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html"
+  }
+ ]
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="masthead">
+<div class="masthead-row1"><span>Cadre de réflexion &amp; d'encadrement · depuis 2010</span><span>lecouloirdusavoir.com</span></div>
+<div class="masthead-row2">
+<a class="nav-brand" href="/">Le Couloir <span>du Savoir</span></a>
+<ul class="nav-links"><li><a href="/#about">Le Site</a></li><li><a href="/#concepts">Concepts</a></li><li><a href="/#publications" class="active">Articles &amp; Contributions</a></li><li><a href="creaq.html">CREAQ</a></li><li><a href="recherche.html">Recherche</a></li><li><a href="lu-pour-vous.html">Lu pour Vous</a></li><li><a href="ressources.html">Ressources</a></li><li><a href="espace-inspecteurs.html">Inspecteurs</a></li><li><a href="espace-rh-management.html">RH &amp; Management</a></li><li><a href="partenariats.html">Partenariats</a></li><li><a href="/#contact">Contact</a></li><li><a href="a-propos.html">À propos</a></li></ul>
+<button type="button" class="nav-toggle" onclick="toggleNav()" aria-label="Ouvrir le menu" aria-controls="mn"><span></span><span></span><span></span></button>
+</div></div>
+<div class="mobile-nav" id="mn"><a href="/">Accueil</a><a href="/#publications">Articles &amp; Contributions</a><a href="creaq.html">CREAQ</a><a href="recherche.html">Recherche</a><a href="lu-pour-vous.html">Lu pour Vous</a><a href="ressources.html">Ressources</a><a href="espace-inspecteurs.html">Inspecteurs</a><a href="espace-rh-management.html">RH &amp; Management</a><a href="partenariats.html">Partenariats</a><a href="a-propos.html">À propos</a></div>
+<header class="hero"><div class="container"><div class="hero-inner">
+<nav class="eyebrow" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/#publications">Articles &amp; Contributions</a></li><li>Enseignant, es-tu mature</li></ol></nav>
+<div class="tagrow"><span class="tag">Développement professionnel</span></div>
+<h1>Enseignant, <em>es-tu mature ?</em><br/>La question que personne n'ose poser sur la maturité professionnelle.</h1>
+<p class="hero-sub">Une question que tout encadreur ressent mais que personne ne pose vraiment.</p>
+<div class="art-meta"><span class="art-meta-item"><strong>MBM</strong> · Le Couloir du Savoir</span><span class="art-meta-item">Lecture : 9 min</span><span class="art-meta-item">Développement professionnel</span></div>
+</div></div></header>
+<main class="art-body" id="contenu">
+<p class="chapeau">Dans le monde éducatif, on parle d'ancienneté, d'expérience ou d'années de service. On parle de diplômes obtenus et de formations suivies. Mais il est une question que personne ne pose jamais franchement, ni dans les salles des maîtres, ni dans les rapports d'inspection, ni dans les cellules d'animation pédagogique.</p>
+<p class="chapeau" style="margin-top:-1.5rem; font-size:1.18rem; font-weight:700; font-style:normal; color:var(--navy);">Cet enseignant devant ses élèves, a-t-il atteint sa maturité professionnelle ?</p>
+<p class="chapeau" style="margin-top:-1.5rem;">Pourtant, tout directeur d'école et tout inspecteur le sait : dès la première visite de classe, quelque chose se voit et se sent qui n'a rien à voir avec l'âge ni avec le diplôme. C'est une présence, une manière d'être face aux élèves, une qualité d'engagement dont les effets sur les apprentissages sont immédiats et durables. Cette qualité a un nom : la maturité professionnelle. Alors, quand peut-on réellement dire qu'un enseignant l'a atteinte ?</p>
 
-<header>
-  <a href="/" class="brand">Le Couloir <span>du Savoir</span></a>
-  <nav>
-    <a href="creaq.html">CREAQ</a>
-    <a href="lu-pour-vous.html">Lu pour vous</a>
-    <a href="espace-inspecteurs.html">Inspecteurs</a>
-    <a href="a-propos.html">À propos</a>
-  </nav>
-</header>
-
-<div class="hero">
-  <div class="hero-tag">Développement professionnel</div>
-  <h1>Enseignant, <em>es-tu mature ?</em><br/>La question que personne n'ose poser sur la maturité professionnelle.</h1>
-  <p class="hero-sub">Une question que tout encadreur ressent mais que personne ne pose vraiment.</p>
-  <div class="hero-meta">
-    <span>MBM · Le Couloir du Savoir</span>
-    <span>Lecture : 9 min</span>
-    <span>Développement professionnel</span>
-  </div>
+<div class="section">
+<div class="section-head">
+<span class="section-num">01</span>
+<h2>Ce que les auteurs ont vu sans le nommer clairement</h2>
+</div>
+<p>La littérature scientifique a beaucoup travaillé sur le développement professionnel des enseignants, mais elle n'a jamais posé la question de la maturité avec la clarté qu'elle mérite.</p>
+<p>Huberman (1989), dans son étude conduite auprès de 160 enseignants sur cinq ans, décrit des phases de la carrière : l'entrée avec la survie et la découverte, puis la stabilisation, l'expérimentation, la remise en question, et enfin le désengagement. Ce modèle est précieux. Mais il confond maturité et ancienneté. Un enseignant peut traverser toutes ces phases sans jamais atteindre une vraie maturité professionnelle. Et un enseignant de cinq ans peut l'avoir déjà atteinte.</p>
+<p>Barone et al. (1996) distinguent quatre niveaux de développement : le novice, le débutant avancé, l'enseignant compétent et l'enseignant efficace. Cette progression est utile, mais elle pense la maturité en termes de compétences techniques uniquement. Elle laisse de côté la dimension motivationnelle, qui est pourtant déterminante.</p>
+<p>Ce que les auteurs n'ont pas articulé, c'est l'équation fondamentale qui permet de comprendre la maturité professionnelle dans toute sa complexité.</p>
 </div>
 
-<div class="article-wrap">
-
-  <p class="chapeau">Dans le monde éducatif, on parle d'ancienneté, d'expérience ou d'années de service. On parle de diplômes obtenus et de formations suivies. Mais il est une question que personne ne pose jamais franchement, ni dans les salles des maîtres, ni dans les rapports d'inspection, ni dans les cellules d'animation pédagogique.</p>
-
-  <p class="chapeau" style="margin-top:-1.5rem; font-size:1.18rem; font-weight:700; font-style:normal; color:var(--navy);">Cet enseignant devant ses élèves, a-t-il atteint sa maturité professionnelle ?</p>
-
-  <p class="chapeau" style="margin-top:-1.5rem;">Pourtant, tout directeur d'école et tout inspecteur le sait : dès la première visite de classe, quelque chose se voit et se sent qui n'a rien à voir avec l'âge ni avec le diplôme. C'est une présence, une manière d'être face aux élèves, une qualité d'engagement dont les effets sur les apprentissages sont immédiats et durables. Cette qualité a un nom : la maturité professionnelle. Alors, quand peut-on réellement dire qu'un enseignant l'a atteinte ?</p>
-
-  <!-- SECTION 1 -->
-  <div class="section">
-    <div class="section-head">
-      <span class="section-num">01</span>
-      <h2>Ce que les auteurs ont vu sans le nommer clairement</h2>
-    </div>
-
-    <p>La littérature scientifique a beaucoup travaillé sur le développement professionnel des enseignants, mais elle n'a jamais posé la question de la maturité avec la clarté qu'elle mérite.</p>
-
-    <p>Huberman (1989), dans son étude conduite auprès de 160 enseignants sur cinq ans, décrit des phases de la carrière : l'entrée avec la survie et la découverte, puis la stabilisation, l'expérimentation, la remise en question, et enfin le désengagement. Ce modèle est précieux. Mais il confond maturité et ancienneté. Un enseignant peut traverser toutes ces phases sans jamais atteindre une vraie maturité professionnelle. Et un enseignant de cinq ans peut l'avoir déjà atteinte.</p>
-
-    <p>Barone et al. (1996) distinguent quatre niveaux de développement : le novice, le débutant avancé, l'enseignant compétent et l'enseignant efficace. Cette progression est utile, mais elle pense la maturité en termes de compétences techniques uniquement. Elle laisse de côté la dimension motivationnelle, qui est pourtant déterminante.</p>
-
-    <p>Ce que les auteurs n'ont pas articulé, c'est l'équation fondamentale qui permet de comprendre la maturité professionnelle dans toute sa complexité.</p>
-  </div>
-
-  <!-- SECTION 2 -->
-  <div class="section">
-    <div class="section-head">
-      <span class="section-num">02</span>
-      <h2>L'équation de la maturité professionnelle</h2>
-    </div>
-
-    <p>La maturité professionnelle d'un enseignant se construit à l'intersection de deux variables indissociables : le degré de motivation et le degré de maîtrise des habiletés professionnelles.</p>
-
-    <p>Ces deux dimensions ne s'additionnent pas. Elles se multiplient. L'une sans l'autre ne produit pas la maturité. C'est leur conjugaison qui la définit.</p>
-
-    <div class="equation">
-      <div class="eq-item">
-        <span>Variable 1</span>
+<div class="section">
+<div class="section-head">
+<span class="section-num">02</span>
+<h2>L'équation de la maturité professionnelle</h2>
+</div>
+<p>La maturité professionnelle d'un enseignant se construit à l'intersection de deux variables indissociables : le degré de motivation et le degré de maîtrise des habiletés professionnelles.</p>
+<p>Ces deux dimensions ne s'additionnent pas. Elles se multiplient. L'une sans l'autre ne produit pas la maturité. C'est leur conjugaison qui la définit.</p>
+<div class="equation">
+<div class="eq-item">
+<span>Variable 1</span>
         Degré de motivation
       </div>
-      <div class="eq-op">×</div>
-      <div class="eq-item">
-        <span>Variable 2</span>
+<div class="eq-op">×</div>
+<div class="eq-item">
+<span>Variable 2</span>
         Maîtrise des habiletés
       </div>
-      <div class="eq-op">=</div>
-      <div class="eq-item eq-result">
-        <span>Résultat</span>
+<div class="eq-op">=</div>
+<div class="eq-item eq-result">
+<span>Résultat</span>
         Maturité professionnelle
       </div>
+</div>
+<p>Cette équation produit quatre profils que tout encadreur reconnaît sur le terrain.</p>
+<div class="profil rust">
+<div class="profil-title">Le profil de l'enthousiaste non stabilisé</div>
+<p>Motivation élevée, habiletés encore en construction. C'est l'enseignant débutant qui brûle d'envie de bien faire, qui prépare ses leçons avec soin, qui s'interroge sur sa pratique, mais dont les gestes professionnels manquent encore d'assurance. Il n'est pas encore mature. Mais il peut le devenir rapidement si l'encadrement est au rendez-vous.</p>
+</div>
+<div class="voix">
+<strong>Pour ceux qui se reconnaissent ici :</strong> votre feu est votre bien le plus précieux. Ne le laissez pas s'éteindre sous le poids de la routine ou de l'isolement. Cherchez un pair qui vous accompagne. Rejoignez une cellule d'animation pédagogique vivante. Votre enthousiasme est une ressource collective, pas seulement personnelle.
     </div>
-
-    <p>Cette équation produit quatre profils que tout encadreur reconnaît sur le terrain.</p>
-
-    <div class="profil rust">
-      <div class="profil-title">Le profil de l'enthousiaste non stabilisé</div>
-      <p>Motivation élevée, habiletés encore en construction. C'est l'enseignant débutant qui brûle d'envie de bien faire, qui prépare ses leçons avec soin, qui s'interroge sur sa pratique, mais dont les gestes professionnels manquent encore d'assurance. Il n'est pas encore mature. Mais il peut le devenir rapidement si l'encadrement est au rendez-vous.</p>
+<div class="profil muted">
+<div class="profil-title">Le profil du technicien désengagé</div>
+<p>Habiletés élevées, motivation affaiblie. C'est le profil le plus répandu et le plus silencieux. L'enseignant sait faire. Il a les gestes, les routines, les automatismes du métier. Mais quelque chose s'est érodé. Huberman l'identifie : l'enseignant se sent moins énergique, moins investi, et la distance affective vis-à-vis des élèves ne cesse de croître. Ce profil est dangereux précisément parce qu'il se rend invisible. L'enseignant fait son cours. Les cahiers de devoirs sont remplis. Mais la classe est froide, et les élèves le sentent.</p>
+</div>
+<div class="voix">
+<strong>Pour ceux qui se reconnaissent ici :</strong> posez-vous cette question honnêtement. Quand avez-vous eu pour la dernière fois une conversation professionnelle vraie avec un collègue ? Pas une plainte, pas une anecdote, mais un échange réel sur ce que vous faites en classe et pourquoi ? Souvent, la passion demeure ; la stimulation, elle, s'est tarie. Et ça, l'encadrement peut le changer.
     </div>
-    <div class="voix">
-      <strong>Pour ceux qui se reconnaissent ici :</strong> votre feu est votre bien le plus précieux. Ne le laissez pas s'éteindre sous le poids de la routine ou de l'isolement. Cherchez un pair qui vous accompagne. Rejoignez une cellule d'animation pédagogique vivante. Votre enthousiasme est une ressource collective, pas seulement personnelle.
+<div class="profil" style="border-left-color:#9CA3AF;">
+<div class="profil-title">Le profil en détresse</div>
+<p>Motivation faible et habiletés insuffisantes. Ce n'est presque jamais un problème de personne. C'est le résultat d'un contexte hostile prolongé sans soutien aucun. Isolement géographique, effectifs surchargés, absence d'encadrement de proximité. Ce profil interpelle directement l'institution, pas l'enseignant.</p>
+</div>
+<div class="voix">
+<strong>À ceux qui vivent cette réalité dans les zones enclavées :</strong> vous n'êtes pas seuls. Et votre situation envoie un signal que le système doit entendre et auquel il doit répondre.
     </div>
-
-    <div class="profil muted">
-      <div class="profil-title">Le profil du technicien désengagé</div>
-      <p>Habiletés élevées, motivation affaiblie. C'est le profil le plus répandu et le plus silencieux. L'enseignant sait faire. Il a les gestes, les routines, les automatismes du métier. Mais quelque chose s'est érodé. Huberman l'identifie : l'enseignant se sent moins énergique, moins investi, et la distance affective vis-à-vis des élèves ne cesse de croître. Ce profil est dangereux précisément parce qu'il se rend invisible. L'enseignant fait son cours. Les cahiers de devoirs sont remplis. Mais la classe est froide, et les élèves le sentent.</p>
-    </div>
-    <div class="voix">
-      <strong>Pour ceux qui se reconnaissent ici :</strong> posez-vous cette question honnêtement. Quand avez-vous eu pour la dernière fois une conversation professionnelle vraie avec un collègue ? Pas une plainte, pas une anecdote, mais un échange réel sur ce que vous faites en classe et pourquoi ? Souvent, ce n'est pas la passion qui manque. C'est la stimulation qui s'est tarie. Et ça, l'encadrement peut le changer.
-    </div>
-
-    <div class="profil" style="border-left-color:#9CA3AF;">
-      <div class="profil-title">Le profil en détresse</div>
-      <p>Motivation faible et habiletés insuffisantes. Ce n'est presque jamais un problème de personne. C'est le résultat d'un contexte hostile prolongé sans soutien aucun. Isolement géographique, effectifs surchargés, absence d'encadrement de proximité. Ce profil interpelle directement l'institution, pas l'enseignant.</p>
-    </div>
-    <div class="voix">
-      <strong>À ceux qui vivent cette réalité dans les zones enclavées :</strong> vous n'êtes pas seuls. Et votre situation n'est pas une fatalité. Elle est un signal que le système doit entendre et auquel il doit répondre.
-    </div>
-
-    <div class="profil gold">
-      <div class="profil-title">Le profil de la maturité professionnelle</div>
-      <p>Motivation élevée et habiletés maîtrisées. Les deux variables s'alimentent mutuellement dans un cercle vertueux. La maîtrise renforce la motivation parce que l'enseignant perçoit l'effet réel de son action sur ses élèves. Et la motivation pousse à approfondir les habiletés parce que la satisfaction de bien faire crée un appétit de mieux faire encore. Bandura (1997) le montre : le sentiment d'efficacité personnelle, la conviction profonde que l'on est capable de produire des effets réels sur ses élèves, est l'un des moteurs les plus puissants de l'engagement professionnel durable.</p>
-    </div>
-  </div>
-
-  <!-- SECTION 3 -->
-  <div class="section">
-    <div class="section-head">
-      <span class="section-num">03</span>
-      <h2>La maturité n'est pas un état stable : le rôle décisif de l'encadrement</h2>
-    </div>
-
-    <p>C'est ici que réside le point le plus important et le moins bien compris du développement professionnel.</p>
-
-    <p>La maturité professionnelle n'est pas un palier que l'on atteint une fois pour toutes. C'est un équilibre dynamique qui peut se dégrader si l'un des deux axes s'affaiblit. Un enseignant mature aujourd'hui peut devenir le technicien désengagé de demain si rien ne vient entretenir ni sa motivation ni ses habiletés.</p>
-
-    <div class="voix">
-      <strong>Personne n'est à l'abri de cette dérive.</strong> Pas les plus expérimentés. Pas les plus convaincus. La question n'est pas de savoir si vous êtes capable d'atteindre la maturité professionnelle. La question est de savoir ce qui vous permettra de la maintenir dans la durée.
-    </div>
-
-    <p>C'est précisément là qu'intervient l'encadrement. Non pas comme contrôle. Mais comme mécanisme de maintien de la maturité professionnelle.</p>
-
-    <p>Le Cadre de Réflexion et d'Encadrement pour un Apprentissage de Qualité agit simultanément sur les deux variables.</p>
-
-    <p>Sur la motivation, par la <strong>Stivation</strong> : la dynamique tripolaire qui articule STImulation, motiVATION et interACTION au sein du groupe professionnel. L'enseignant encadreur pair stimule son collègue. L'interaction collective ranime le sens du métier. Et la motivation intrinsèque, nourrie par le groupe, retrouve sa profondeur.</p>
-
-    <p>Sur les habiletés, par la <strong>réflexivité collective</strong> : l'analyse partagée des pratiques de classe, le retour sur les gestes professionnels, la co-construction de réponses aux difficultés rencontrées. L'enseignant ne progresse pas seul dans son coin. Il progresse avec d'autres, dans un espace de confiance où l'erreur est une ressource et non une honte.</p>
-
-    <p>La <strong>Triade Dynamique Intersubjective</strong> éclaire l'architecture de cet espace : l'inspecteur, l'enseignant pair-formateur et l'enseignant en exercice s'y influencent en même temps, et chacun apprend des deux autres. Les apprentissages de l'élève en sont la finalité.</p>
-
-    <div class="voix">
-      <strong>À vous, encadreurs, inspecteurs, directeurs d'école :</strong> l'encadrement n'est pas une visite de contrôle. C'est une présence qui dit à l'enseignant : ce que tu fais compte, et je suis là pour que tu le fasses mieux. Cette différence de posture change tout.
-    </div>
-  </div>
-
-  <!-- SECTION 4 -->
-  <div class="section">
-    <div class="section-head">
-      <span class="section-num">04</span>
-      <h2>L'effet sur les élèves : quand la maturité devient leur moteur</h2>
-    </div>
-
-    <p>Un enseignant mature professionnellement ne garde pas sa maturité pour lui. Il la diffuse. Sans le formuler, sans même en être toujours conscient, il entraîne ses élèves dans son élan.</p>
-
-    <div class="adage">
-      <div class="adage-wolof">« Lu ju juge ci xol, xol lay tabbi. »</div>
-      <div class="adage-trad">Ce qui vient vraiment du coeur atteint le coeur.</div>
-    </div>
-
-    <p>Quand l'enseignant arrive en classe avec conviction, avec l'envie sincère de faire progresser chaque élève, avec la certitude profonde que son métier a du sens, ce n'est pas seulement un message pédagogique qu'il transmet. C'est une énergie. Une posture. Un état d'être. Et les élèves, qui sont infiniment plus sensibles qu'on ne le croit à ce qui est authentique, le reçoivent directement. Ils s'engagent différemment. Ils acceptent mieux l'effort. Ils surmontent mieux les obstacles. Ils osent davantage parce qu'ils sentent que leur maître croit en eux.</p>
-
-    <p>À l'inverse, un enseignant qui enseigne sans y croire ne trompe personne. Les élèves perçoivent le désengagement avant même que la leçon commence. La classe se ferme. Les esprits se distraient. Et ce qui aurait pu être un moment d'apprentissage devient une heure perdue pour tout le monde.</p>
-
-    <div class="voix">
-      <strong>Posez-vous cette question, honnêtement, avant chaque leçon :</strong> est-ce que je suis vraiment là ? Est-ce que ce que je m'apprête à faire vient du coeur ? Vos élèves ont la réponse avant même que vous ayez ouvert la bouche.
-    </div>
-
-    <div class="adage">
-      <div class="adage-wolof">« Xale su maggee, gëram ba mu xarab. »</div>
-      <div class="adage-trad">Quand l'enfant aura grandi, il saura reconnaître celui qui l'a vraiment enseigné.</div>
-    </div>
-
-    <p>L'élève oublie les leçons. Il oublie les dates, les formules, les règles de grammaire. Mais il n'oublie jamais l'enseignant qui croyait en lui. Celui dont la présence en classe était une présence entière. Celui dont la parole portait parce qu'elle venait du coeur. Des années plus tard, c'est cet enseignant-là qu'il cite. C'est à lui qu'il pense quand il se souvient de ce que l'école lui a donné.</p>
-
-    <p>La maturité professionnelle de l'enseignant ne se mesure donc pas seulement aux résultats des évaluations certificatives. Elle se mesure aussi à ce que l'élève emporte avec lui pour la vie.</p>
-  </div>
-
-  <!-- CONCLUSION -->
-  <div class="conclusion">
-    <p>Un enseignant mature professionnellement n'est pas né ainsi. Il l'est devenu parce que quelqu'un ou quelque chose a maintenu en lui, simultanément, la motivation à enseigner et le désir d'approfondir ses habiletés.</p>
-    <p>La formation initiale pose les bases. Elle ne suffit pas. C'est le travail de l'encadrement de proximité, permanent et bienveillant, qui fait la différence entre un enseignant qui stagne et un enseignant qui grandit.</p>
-    <p>Et si vous êtes encadreur, inspecteur, directeur d'école : votre rôle n'est pas d'évaluer la maturité de vos enseignants. Votre rôle est de la cultiver. Chaque visite, chaque entretien, chaque moment partagé est une occasion de raviver l'un des deux axes. La motivation ou les habiletés. Ou les deux ensemble.</p>
-    <p>Et quand l'enseignant grandit, la classe grandit avec lui.</p>
-    <p class="slogan">Là où l'école apprend d'elle-même.</p>
-  </div>
-
-  <!-- PARTAGE -->
-  <div class="share-wrap">
-    <p class="share-label">Partager cet article</p>
-    <div class="share-btns">
-      <a class="sh wa"
-         href="https://api.whatsapp.com/send?text=La%20maturité%20professionnelle%20de%20l'enseignant%20%3A%20https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html"
-         target="_blank" rel="noopener">&#128172; WhatsApp</a>
-      <a class="sh fb"
-         href="https://www.facebook.com/sharer/sharer.php?u=https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html"
-         target="_blank" rel="noopener">&#128100; Facebook</a>
-      <a class="sh li"
-         href="https://www.linkedin.com/sharing/share-offsite/?url=https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html"
-         target="_blank" rel="noopener">&#128101; LinkedIn</a>
-    </div>
-  </div>
-
-  <!-- SIGNATURE -->
-  <div class="signature">
-    <div class="sig-av">MBM</div>
-    <div class="sig-text">
-      <strong>MBM · Le Couloir du Savoir</strong>
-      <span>Recherche et innovation en éducation · lecouloirdusavoir.com</span>
-    </div>
-  </div>
-
-  <!-- A LIRE AUSSI -->
-  <div class="a-lire" id="a-lire-aussi">
-    <h3>À lire aussi</h3>
-  </div>
-
+<div class="profil gold">
+<div class="profil-title">Le profil de la maturité professionnelle</div>
+<p>Motivation élevée et habiletés maîtrisées. Les deux variables s'alimentent mutuellement dans un cercle vertueux. La maîtrise renforce la motivation parce que l'enseignant perçoit l'effet réel de son action sur ses élèves. Et la motivation pousse à approfondir les habiletés parce que la satisfaction de bien faire crée un appétit de mieux faire encore. Bandura (1997) le montre : le sentiment d'efficacité personnelle, la conviction profonde que l'on est capable de produire des effets réels sur ses élèves, est l'un des moteurs les plus puissants de l'engagement professionnel durable.</p>
+</div>
 </div>
 
+<div class="section">
+<div class="section-head">
+<span class="section-num">03</span>
+<h2>La maturité n'est pas un état stable : le rôle décisif de l'encadrement</h2>
+</div>
+<p>C'est ici que réside le point le plus important et le moins bien compris du développement professionnel.</p>
+<p>La maturité professionnelle n'est jamais acquise une fois pour toutes : cet équilibre dynamique peut se dégrader si l'un des deux axes s'affaiblit. Un enseignant mature aujourd'hui peut devenir le technicien désengagé de demain si rien ne vient entretenir ni sa motivation ni ses habiletés.</p>
+<div class="voix">
+<strong>Personne n'est à l'abri de cette dérive.</strong> Pas les plus expérimentés. Pas les plus convaincus. La question n'est pas de savoir si vous êtes capable d'atteindre la maturité professionnelle. La question est de savoir ce qui vous permettra de la maintenir dans la durée.
+    </div>
+<p>L'encadrement intervient à ce moment. Sa fonction n'est pas le contrôle, mais l'entretien de la maturité professionnelle.</p>
+<p>Le Cadre de Réflexion et d'Encadrement pour un Apprentissage de Qualité agit simultanément sur les deux variables.</p>
+<p>Sur la motivation, par la <strong>Stivation</strong> : la dynamique tripolaire qui articule STImulation, motiVATION et interACTION au sein du groupe professionnel. L'enseignant encadreur pair stimule son collègue. L'interaction collective ranime le sens du métier. Et la motivation intrinsèque, nourrie par le groupe, retrouve sa profondeur.</p>
+<p>Sur les habiletés, par la <strong>réflexivité collective</strong> : l'analyse partagée des pratiques de classe, le retour sur les gestes professionnels, la co-construction de réponses aux difficultés rencontrées. L'enseignant ne progresse pas seul dans son coin. Il progresse avec d'autres, dans un espace de confiance où l'erreur est une ressource et non une honte.</p>
+<p>La <strong>Triade Dynamique Intersubjective</strong> éclaire l'architecture de cet espace : l'inspecteur, l'enseignant pair-formateur et l'enseignant en exercice s'y influencent en même temps, et chacun apprend des deux autres. Les apprentissages de l'élève en sont la finalité.</p>
+<div class="voix">
+<strong>À vous, encadreurs, inspecteurs, directeurs d'école :</strong> l'encadrement est une présence. Il dit à l'enseignant : ce que tu fais compte, et je suis là pour que tu le fasses mieux. Cette différence de posture change tout.
+    </div>
+</div>
+
+<div class="section">
+<div class="section-head">
+<span class="section-num">04</span>
+<h2>L'effet sur les élèves : quand la maturité devient leur moteur</h2>
+</div>
+<p>Un enseignant mature professionnellement ne garde pas sa maturité pour lui. Il la diffuse. Sans le formuler, sans même en être toujours conscient, il entraîne ses élèves dans son élan.</p>
+<div class="adage">
+<div class="adage-wolof">« Lu ju juge ci xol, xol lay tabbi. »</div>
+<div class="adage-trad">Ce qui vient vraiment du coeur atteint le coeur.</div>
+</div>
+<p>Quand l'enseignant arrive en classe avec conviction, avec l'envie sincère de faire progresser chaque élève, avec la certitude profonde que son métier a du sens, il transmet une énergie en même temps qu'un message pédagogique. Une posture. Un état d'être. Et les élèves, qui sont infiniment plus sensibles qu'on ne le croit à ce qui est authentique, le reçoivent directement. Ils s'engagent différemment. Ils acceptent mieux l'effort. Ils surmontent mieux les obstacles. Ils osent davantage parce qu'ils sentent que leur maître croit en eux.</p>
+<p>À l'inverse, un enseignant qui enseigne sans y croire ne trompe personne. Les élèves perçoivent le désengagement avant même que la leçon commence. La classe se ferme. Les esprits se distraient. Et ce qui aurait pu être un moment d'apprentissage devient une heure perdue pour tout le monde.</p>
+<div class="voix">
+<strong>Posez-vous cette question, honnêtement, avant chaque leçon :</strong> est-ce que je suis vraiment là ? Est-ce que ce que je m'apprête à faire vient du coeur ? Vos élèves ont la réponse avant même que vous ayez ouvert la bouche.
+    </div>
+<div class="adage">
+<div class="adage-wolof">« Xale su maggee, gëram ba mu xarab. »</div>
+<div class="adage-trad">Quand l'enfant aura grandi, il saura reconnaître celui qui l'a vraiment enseigné.</div>
+</div>
+<p>L'élève oublie les leçons. Il oublie les dates, les formules, les règles de grammaire. Mais il n'oublie jamais l'enseignant qui croyait en lui. Celui dont la présence en classe était une présence entière. Celui dont la parole portait parce qu'elle venait du coeur. Des années plus tard, c'est cet enseignant-là qu'il cite. C'est à lui qu'il pense quand il se souvient de ce que l'école lui a donné.</p>
+<p>La maturité professionnelle de l'enseignant ne se mesure donc pas seulement aux résultats des évaluations certificatives. Elle se mesure aussi à ce que l'élève emporte avec lui pour la vie.</p>
+</div>
+
+<div class="conclusion">
+<p>Un enseignant mature professionnellement n'est pas né ainsi. Il l'est devenu parce que quelqu'un ou quelque chose a maintenu en lui, simultanément, la motivation à enseigner et le désir d'approfondir ses habiletés.</p>
+<p>La formation initiale pose les bases. Elle ne suffit pas. C'est le travail de l'encadrement de proximité, permanent et bienveillant, qui fait la différence entre un enseignant qui stagne et un enseignant qui grandit.</p>
+<p>Et si vous êtes encadreur, inspecteur, directeur d'école : votre rôle n'est pas d'évaluer la maturité de vos enseignants. Votre rôle est de la cultiver. Chaque visite, chaque entretien, chaque moment partagé est une occasion de raviver l'un des deux axes. La motivation ou les habiletés. Ou les deux ensemble.</p>
+<p>Et quand l'enseignant grandit, la classe grandit avec lui.</p>
+<p class="slogan">Là où l'école apprend d'elle-même.</p>
+</div>
+
+<div class="share-wrap">
+<p class="share-label">Partager cet article</p>
+<div class="share-btns">
+<a class="sh wa" href="https://api.whatsapp.com/send?text=La%20maturité%20professionnelle%20de%20l'enseignant%20%3A%20https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html" rel="noopener" target="_blank">WhatsApp</a>
+<a class="sh fb" href="https://www.facebook.com/sharer/sharer.php?u=https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html" rel="noopener" target="_blank">Facebook</a>
+<a class="sh li" href="https://www.linkedin.com/sharing/share-offsite/?url=https://lecouloirdusavoir.com/maturite-professionnelle-enseignant.html" rel="noopener" target="_blank">LinkedIn</a>
+</div>
+</div>
+
+<div class="signature">
+<div class="sig-av">MBM</div>
+<div class="sig-text">
+<strong>MBM · Le Couloir du Savoir</strong>
+<span>Recherche et innovation en éducation · lecouloirdusavoir.com</span>
+</div>
+</div>
+
+<div class="lire-aussi"><p class="lire-label">À lire aussi</p><ul><li><a href="article-conflit-cognitif.html">Le conflit cognitif en classe</a></li><li><a href="article-motivation-enseignant.html">Enseigner par conviction, pas par calcul</a></li><li><a href="apc-creaq.html">L'APC au Sénégal et le CREAQ</a></li></ul></div>
+</main>
 <footer>
-  <p>&copy; 2026 <a href="/">Le Couloir du Savoir</a> · Tous droits réservés</p>
-  <p style="margin-top:0.4rem;"><a href="politique-confidentialite.html">Politique de confidentialité</a></p>
+<div class="footer-inner">
+<div>
+<div class="fbrand">Le Couloir du Savoir <span style="color:rgba(255,255,255,0.4);font-style:italic;font-weight:400">· Laboratoire de la Stivation</span></div>
+<p class="fdesc">Un laboratoire ouvert dédié à l'éducation et à la formation en Afrique subsaharienne. Trois concepts originaux : Stivation, CREAQ, TDI.</p>
+<a href="https://wa.me/221763615562?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20Le%20Couloir%20du%20Savoir." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;font-family:sans-serif;font-size:0.78rem;font-weight:600;padding:10px 18px;border-radius:4px;text-decoration:none">WhatsApp</a>
+</div>
+<div><p class="fhead">Navigation</p><ul class="flinks">
+<li><a href="/">Accueil</a></li><li><a href="/#publications">Articles &amp; Contributions</a></li><li><a href="creaq.html">CREAQ</a></li><li><a href="recherche.html">Recherche</a></li><li><a href="lu-pour-vous.html">Lu pour Vous</a></li><li><a href="ressources.html">Ressources</a></li><li><a href="espace-inspecteurs.html">Espace Inspecteurs</a></li><li><a href="espace-rh-management.html">RH &amp; Management</a></li><li><a href="a-propos.html">À propos</a></li></ul></div>
+<div><p class="fhead">Articles récents</p><ul class="flinks">
+<li><a href="bilinguisme-scolaire-afrique.html">Le bilinguisme scolaire en Afrique</a></li>
+<li><a href="gouvernance-directions-ia-ief.html">Directions nationales, IA et IEF</a></li>
+<li><a href="cfee-blanc-2026-kaba-diakhate.html">CFEE Blanc 2026</a></li>
+<li><a href="stivation-motivation-andragogique.html">La Stivation · Théorie fondatrice</a></li>
+<li><a href="stivation-creaq-tdi-triptyque-theorique.html">Stivation, CREAQ et TDI</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 <strong style="color:var(--gold)">Le Couloir du Savoir</strong> · Laboratoire de la Stivation · Afrique subsaharienne</span>
+<div style="display:flex;gap:0;height:16px;border-radius:2px;overflow:hidden"><span style="width:16px;height:16px;background:#00853F"></span><span style="width:16px;height:16px;background:#FDEF42"></span><span style="width:16px;height:16px;background:#E31B23"></span></div></div>
 </footer>
-
 <script src="main.js"></script>
-
+<script>function toggleNav(){document.getElementById('mn').classList.toggle('open')}</script>
 <script src="/chaine.js" defer></script>
 </body>
 </html>
