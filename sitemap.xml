@@ -308,12 +308,13 @@
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/recherche.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/a-propos.html</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/abandon-de-poste-fonction-publique-senegal.html</loc>
@@ -439,7 +440,7 @@
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/asj-tdi-formation-continue-enseignants.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/bilinguisme-couloir-du-savoir.html</loc>
@@ -606,6 +607,7 @@
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/liens-stivation-modele-apprentissage-informel.html</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/lu-pour-vous-bressoux.html</loc>
@@ -677,7 +679,7 @@
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/rasef-creaq-inspecteur-formation-pairs.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lecouloirdusavoir.com/reformes-curriculaires.html</loc>
@@ -739,5 +741,13 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lecouloirdusavoir.com/mbaye-2026-modele-stivation-liens.pdf</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://lecouloirdusavoir.com/mbaye-2026-creaq-inspecteur-rasef.pdf</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
