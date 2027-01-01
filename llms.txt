@@ -13,7 +13,7 @@ La Stivation, le CREAQ et la TDI ont été élaborés par Mouhamadou Bamba Mbaye
 ## Pages de référence
 
 - [Accueil](https://lecouloirdusavoir.com/) : présentation du site, des concepts et des derniers articles.
-- [Le CREAQ, chroniques du terrain](https://lecouloirdusavoir.com/creaq.html) : fonctionnement du dispositif, chiffres, questions fréquentes et 39 témoignages de directeurs et d'enseignants.
+- [Le CREAQ, chroniques du terrain](https://lecouloirdusavoir.com/creaq.html) : fonctionnement du dispositif, chiffres, questions fréquentes et 37 témoignages de directeurs et d'enseignants.
 - [Stivation, CREAQ et TDI : le triptyque théorique](https://lecouloirdusavoir.com/stivation-creaq-tdi-triptyque-theorique.html)
 - [Lexique de la Stivation](https://lecouloirdusavoir.com/lexique.html)
 - [À propos](https://lecouloirdusavoir.com/a-propos.html)
