@@ -24,6 +24,12 @@ La Stivation, le CREAQ et la TDI ont été élaborés par Mouhamadou Bamba Mbaye
 - [Le CREAQ dans RASEF n°8](https://lecouloirdusavoir.com/rasef-creaq-inspecteur-formation-pairs.html) : Mbaye, M. B. (2026). L'inspecteur de l'éducation, architecte et pilote de la formation par les pairs. Revue Africaine des Sciences de l'Éducation et de la Formation, (8), 252-264. Texte intégral : https://lecouloirdusavoir.com/mbaye-2026-creaq-inspecteur-rasef.pdf
 - [La TDI dans l'African Scientific Journal](https://lecouloirdusavoir.com/asj-tdi-formation-continue-enseignants.html) : Mbaye, M. B. (2026). La Triade Dynamique Intersubjective (TDI). African Scientific Journal, 3(38), 1-19. https://doi.org/10.5281/zenodo.23064871
 
+## Travaux d'autres auteurs mentionnant ces concepts
+
+- Fall, A., et Hanne, M. S. S. (2026). Motivation des enseignants dans le département de Tivaouane. Revue-IRS, 4(6), p. 10664-10671. https://doi.org/10.5281/zenodo.24406675 : mentionne le CREAQ parmi les espaces possibles de réflexion collective, sans en évaluer les effets.
+- BA, A. (2026). L'impact du style de management sur la fidélisation et la rétention des talents au sein des banques en Mauritanie. Mémoire de MBA, Groupe ISM, Dakar : utilise la Stivation dans son cadre théorique.
+- Liste tenue à jour : https://lecouloirdusavoir.com/recherche.html#autres-auteurs
+
 ## Rubriques
 
 - [Espace Inspecteurs](https://lecouloirdusavoir.com/espace-inspecteurs.html) : outils et réflexions pour les inspecteurs, directeurs et cadres de l'éducation.
