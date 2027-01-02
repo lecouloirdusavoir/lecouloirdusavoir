@@ -13,7 +13,8 @@ La Stivation, le CREAQ et la TDI ont été élaborés par Mouhamadou Bamba Mbaye
 ## Pages de référence
 
 - [Accueil](https://lecouloirdusavoir.com/) : présentation du site, des concepts et des derniers articles.
-- [Le CREAQ, chroniques du terrain](https://lecouloirdusavoir.com/creaq.html) : fonctionnement du dispositif, chiffres, questions fréquentes et 37 témoignages de directeurs et d'enseignants.
+- [Le CREAQ, encadrement des enseignants par les pairs](https://lecouloirdusavoir.com/creaq.html) : dispositif conçu par Mouhamadou Bamba Mbaye (2015) ; principes, acteurs, adaptation à d'autres pays, conditions, limites et travaux de recherche.
+- [Témoignages du CREAQ](https://lecouloirdusavoir.com/temoignages.html) : 37 témoignages d'encadreurs, de directeurs et d'enseignants du Sénégal.
 - [Stivation, CREAQ et TDI : le triptyque théorique](https://lecouloirdusavoir.com/stivation-creaq-tdi-triptyque-theorique.html)
 - [La Triade Dynamique Intersubjective (TDI)](https://lecouloirdusavoir.com/triade-dynamique-intersubjective-tdi.html) : définition, origine dans le CREAQ, trois pôles, mécanismes, limites et référence à citer.
 - [Lexique de la Stivation](https://lecouloirdusavoir.com/lexique.html)
