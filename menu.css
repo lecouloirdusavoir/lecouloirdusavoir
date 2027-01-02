@@ -17,3 +17,4 @@
 .mobile-nav summary::-webkit-details-marker{display:none}
 .nav-links button:focus-visible,.nav-links a:focus-visible,.mobile-nav summary:focus-visible,.mobile-nav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media(max-width:1060px){.masthead .nav-links{gap:13px}}
+@media(min-width:901px) and (max-width:1060px){.masthead .nav-links{gap:10px;flex-wrap:nowrap}.masthead .nav-links>li>a,.masthead .nav-links button{font-size:.62rem;letter-spacing:.02em}}
