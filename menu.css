@@ -1,0 +1,19 @@
+/* Menu commun du site */
+.masthead .nav-links{gap:22px}
+.has-sub{position:relative}
+.nav-links button{font-family:'DM Sans',sans-serif;font-size:.67rem;font-weight:500;color:rgba(255,255,255,.72);letter-spacing:.06em;text-transform:uppercase;background:none;border:0;padding:0;cursor:pointer;white-space:nowrap}
+.nav-links button::after{content:' ▾';color:var(--gold)}
+.sub{display:none;position:absolute;top:100%;left:-16px;min-width:250px;background:#0F4C3A;border:1px solid rgba(224,153,107,.35);padding:8px 0;z-index:60}
+.has-sub:last-child .sub{left:auto;right:0}
+.has-sub:hover .sub,.has-sub:focus-within .sub{display:block}
+.masthead .nav-links .sub a{display:block;padding:9px 18px;text-transform:none;letter-spacing:.01em;font-size:.86rem;color:rgba(255,255,255,.88)}
+.mobile-nav details{border-bottom:1px solid rgba(255,255,255,.06)}
+.mobile-nav summary{font-family:'DM Sans',sans-serif;font-size:.95rem;font-weight:600;color:#fff;padding:12px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.mobile-nav summary::after{content:'+';color:var(--gold);font-size:1.2rem;line-height:1}
+.mobile-nav details[open] summary::after{content:'−'}
+.mobile-nav details a{display:block;padding:9px 0 9px 16px;border:0}
+.mobile-nav>a{font-size:.95rem;font-weight:600;color:#fff;padding:12px 0}
+.nav-links a:hover,.nav-links button:hover,.mobile-nav a:hover{color:var(--gold)}
+.mobile-nav summary::-webkit-details-marker{display:none}
+.nav-links button:focus-visible,.nav-links a:focus-visible,.mobile-nav summary:focus-visible,.mobile-nav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:1060px){.masthead .nav-links{gap:13px}}
